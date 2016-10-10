@@ -1,0 +1,42 @@
+= Configuração Inicial =
+Ao realizar o primeiro acesso ao sistema você será redirecionado para uma pagina de Configuração Inicial. As configurações existentes nessa tela são basicas e essenciais para utilização do Sistema.
+
+=== Administrador ===
+Ao realizar a configuração inicial o Sistema torna obrigatório um usuário administrador. Esse usuário será unico, não poderá ser desabilitado e receberá notificações de comportamento do Sistema por email.
+
+[[images/configuracao-administrador.png|height="200"]]
+
+'''Armazene com segurança as informções de acesso para esse usuário'''. <br/><br/>
+
+=== Prjeto ===
+Utilizado para informar o nome do projeto em construção.
+
+[[images/configuracao-projeto.png|height="200"]]
+
+=== Domínio ===
+Ao criar um novo projeto o mesmo deve ser registrado em um domínio, Otus Domain.O Domínio fornecerá interface para gerência de uma série de recursos administrativos do respectivo projeto. <br />
+
+Informe o endereço completo para acesso a url do domínio, ex: <br />
+http://domain.com.br
+
+Caso o mesmo possui uma porta especifica adicione ao endereço, ex: <br />
+http://domain.com.br:8080
+
+O sistema ira comunicar-se com o respectivo domínio, caso o mesmo não esteja acessível será apresentada uma mensagem de erro. 
+
+[[images/configuracao-email.png|height="200"]]
+
+=== Email ===
+O sistema utiliza emails como padrão de comunicação. É essencial o fornecimento de um serviço de emails válido para realizar essa comunicação.
+
+[[images/configuracao-email.png|height="200"]]
+
+'''Prefixo para Emails:''' O valor informado sera utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado afim de facilitar filtros e buscas por assuntos relacionados. <br/>
+'''Email:''' Email que será utilizado no serviço.<br/>
+'''Senha:''' Senha para acesso ao serviço de email utilizado.<br/>
+
+''
+Para facilitar a utilização e evitar a necessidade da utilização de um servidor de
+SMTP dedicado, indicamos a utilização de uma conta de email GMAIL.
+Para utilizar esse recurso você deve ativar a utilização de [https://support.google.com/accounts/answer/6010255?hl=pt-BR aplicativos menos seguros].
+''
