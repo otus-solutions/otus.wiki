@@ -8,7 +8,7 @@ Ao realizar a configuração inicial o Sistema torna obrigatório um usuário ad
 
 '''Armazene com segurança as informções de acesso para esse usuário'''. <br/><br/>
 
-=== Prjeto ===
+=== Projeto ===
 Utilizado para informar o nome do projeto em construção.
 
 [[images/configuracao-projeto.png|height="200"]]
