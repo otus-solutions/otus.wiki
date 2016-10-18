@@ -1,0 +1,16 @@
+A plataforma Otus é composta por multiplos módulos. Cada um possui recursos especificos e atua em uma determinada etapa do processo.
+O funcionamento dos módulos é independente dos demais e podemos ser implementados dentro de um unico ambiente (infraestrutura) ou separadamente, busca um balanceamento de carga mais eficiente.
+
+Os módulos são:
+
+* [https://github.com/ccem-dev/otus-studio/wiki Otus Studio]
+* [https://github.com/ccem-dev/otus-domain/wiki Otus Domain]
+* [https://github.com/ccem-dev/otus-domain/wiki Otus]
+
+= Template =
+Templates são a estrutura basica utilizada para representar um formulário. Ele possui a definições de questões, validações, regras de navegação e informações de identificação.
+
+== Publicação ==
+O processo de tornar disponivel um determinado formulário para adição a um participante no projeto Otus é chamado de '''publicação'''.
+
+[[images/otus-publish-template-modules.png|height="200"]]
