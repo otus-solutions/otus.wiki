@@ -7,6 +7,8 @@ Os módulos são:
 * [https://github.com/ccem-dev/otus-domain/wiki Otus Domain]
 * [https://github.com/ccem-dev/otus-domain/wiki Otus]
 
+[[images/url-modules.png|height="200"]]
+
 = Template =
 Templates são a estrutura basica utilizada para representar um formulário. Ele possui a definições de questões, validações, regras de navegação e informações de identificação.
 
