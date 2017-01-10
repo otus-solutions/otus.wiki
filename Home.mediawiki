@@ -62,7 +62,8 @@ O solicitação de acesso é feita atraves do preenchimento do formulário de ca
 O acesso ao formulário é feito através do botão <b>cadastrar-se</b> e direciona o usuário a respectivo formulário.
 
 <blockquote>
-O acesso ao sistema somente será possivel após a etapa de <b>Autorização de Acesso</b>
+O acesso ao sistema somente será possivel após a etapa de <b>Autorização de Acesso</b>.
+<b>O e-mail informado deve ser de uso constante pois toda a comunicação do sistema será feita através dele.</b>
 </blockquote>
 
 [[images/cadastramento-usuario.png|height="200"]]
@@ -71,3 +72,17 @@ O acesso ao sistema somente será possivel após a etapa de <b>Autorização de 
 Após a Solicitação de Acesso de um usuário o mesmo deverá ser Autorizado por um usuário com acesso, e permissões para tal tarefa, no Sistema Otus Domain.
 
 O acesso ao sistema pode ser revogado a qualquer momento por um usuário com acesso, e permissões para tal tarefa, no Sistema Otus Domain.
+
+= Autenticação =
+O processo de autenticação de acesso ao Sistema Otus ocorre através da sua página inicial. 
+Deverão ser informados e-mail e senha.
+
+<blockquote>
+Evite logar-se em mais de uma maquina ou mesmo tempo. Essa atitude pode colocar a segurança e confiança dos seus dados em risco.<br>
+<b>O Sistema possui mecanismos para identificar e registar multiplos logins e fazer com que problemas relacionados aos mesmos sejam identificáveis.</b>
+</blockquote>
+
+== Identificação de Usuário == 
+Após realizar a autenticação no Sistema Otus o usuário será identificado pelo seu nome, localizado no canto superior direito do menu da aplicação.
+
+[[images/toolbar.png|height="200"]]
