@@ -47,3 +47,18 @@ Para facilitar a utilização e evitar a necessidade da utilização de um servi
 SMTP dedicado, indicamos a utilização de uma conta de email GMAIL.
 Para utilizar esse recurso você deve ativar a utilização de [https://support.google.com/accounts/answer/6010255?hl=pt-BR aplicativos menos seguros].
 </blockquote>
+
+= Cadastramento de Usuário =
+O cadastramento de usuários no Sistema Otus é feito em duas etapas.
+
+# Solicitação de Acesso
+## Autorização de Acesso
+
+Esse duplo procedimento tem como intuito evitar o acesso a informações sensiveis, como senhas de usuários.
+
+== Solicitação de Acesso == 
+O solicitação de acesso é feita atraves do preenchimento do formulário de cadatramento. Esse formulário deve ser <b>preenchido com dados reais.</b>
+
+O acesso ao formulário é feito através do botão <b>cadastrar-se</b> e direciona o usuário a respectivo formulário.
+
+[[images/cadastramento-usuario.png|height="200"]]
