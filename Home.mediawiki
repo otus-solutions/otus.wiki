@@ -102,3 +102,6 @@ A busca considera a aplicação do valor informado em qualquer parte do campo, e
 [[images/busca-rapida.png|height="200"]]
 
 No exemplo acima, o valor informado é <b>Mari</b> e os resultados encontrados possuem o valor definido em meio a sua sentença: Gislaine <b>Mari</b>no.
+
+=== Seleção de Participante ===
+Para realizar a seleção do participante somente é necessario clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção de um participante você será direcionado para a página de atividades.
