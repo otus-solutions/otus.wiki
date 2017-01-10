@@ -9,7 +9,7 @@ Após inicializar o Servidor, que será responsavel pela hospedagem do Sistema, 
 == Administrador ==
 Ao realizar a configuração inicial o Sistema torna obrigatória a definição de um usuário administrador. Esse usuário será unico, não poderá ser desabilitado e receberá notificações de comportamento do Sistema por email.
 
-[[images/configuracao-administrador.png|height="200"]]
+[[images/configuracao-administrador.png|height="50"]]
 
 <blockquote>
 Armazene com segurança as informações de acesso para esse usuário
@@ -86,3 +86,4 @@ Evite logar-se em mais de uma maquina ou mesmo tempo. Essa atitude pode colocar 
 Após realizar a autenticação no Sistema Otus o usuário será identificado pelo seu nome, localizado no canto superior direito do menu da aplicação.
 
 [[images/toolbar.png|height="200"]]
+
