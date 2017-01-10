@@ -52,7 +52,7 @@ Para utilizar esse recurso você deve ativar a utilização de [https://support.
 O cadastramento de usuários no Sistema Otus é feito em duas etapas.
 
 # Solicitação de Acesso
-## Autorização de Acesso
+# Autorização de Acesso
 
 Esse duplo procedimento tem como intuito evitar o acesso a informações sensiveis, como senhas de usuários.
 
@@ -87,3 +87,18 @@ Após realizar a autenticação no Sistema Otus o usuário será identificado pe
 
 [[images/toolbar.png|height="200"]]
 
+= Participante =
+Um participante é definido basicamente pelos seguintes valores:
+* Número de Recrutamento
+* Centro
+* Nome
+* Data de Nascimento
+* Sexo
+
+== Busca Rápida ==
+Tem como intuito fornecer ao usuário um acesso a consultas rapidas utilizando os valores <b>Nome</b> ou <b>Número de Recrutamento</b>.
+A busca considera a aplicação do valor informado em qualquer parte do campo, ex:
+
+[[images/busca-rapida.png|height="200"]]
+
+No exemplo acima, o valor informado é <b>Mari</b> e os resultados encontrados possuem o valor definido em meio a sua sentença: Gislaine <b>Mari</b>no.
