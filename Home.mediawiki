@@ -105,3 +105,9 @@ No exemplo acima, o valor informado é <b>Mari</b> e os resultados encontrados p
 
 === Seleção de Participante ===
 Para realizar a seleção do participante somente é necessario clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção de um participante você será direcionado para a página de atividades.
+
+= Menu de Navegação = 
+O Menu de Navegação tem como intuito disponibilizar o acesso rápido a multiplas áreas do Sistema. Juntamente com a navegação apresentar informações básicas para auxiliar o uso.
+
+<b>Acesso ao menu lateral</b>
+[[images/menu-lateral.png|height="200"]]
