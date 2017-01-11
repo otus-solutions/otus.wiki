@@ -145,6 +145,10 @@ Ao realizar a adição de uma atividade do tipo <b>Atividade em Papel</b> a mesm
 O aferidor responsável pela aplicação do formulário em papel tambem deve ser informado e previamente cadastrado no Sistema Otus.
 Ambos os dados, data e aferidor são obrigatórios para adição de formulários em papel.
 
+<blockquote>
+A busca pelo aferidor deve ser feita pelo nome.
+</blockquote>
+
 [[images/selecao-atividades-adicao.png|height="200"]]
 
 
