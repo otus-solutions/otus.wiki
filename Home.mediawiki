@@ -136,7 +136,7 @@ Para realizar a adição de uma atividades é necessario previamente selecionar 
 
 === Atividade em Papel ===
 Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade Em Papel</b>.
-Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon-atividades.png|height="200"]].
+Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon.png|height="200"]].
 
 === Atividade Online ===
 
