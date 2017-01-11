@@ -132,7 +132,11 @@ A área atividades tem como intuito disponibilizar acesso a todos os formulário
 São consideradas atividades todos os formulários atrelados a um determinado participante.
 
 == Adição de Atividades ==
-Para realizar a adição de uma atividades é necessario previamente selecionar um participante. Existem dois tipos de atividades disponiveis para adição: Atividade em Papel, Atividade Online.
+Para realizar a adição de uma atividades é necessario previamente selecionar um participante. Existem dois tipos de atividades disponiveis para adição: <b>Atividade em Papel</b>, <b>Atividade Online</b>.
+
+A adição de atividades é realizada utilizando o botão flutuante disponível no canto inferior direito da tela, considerando que o participante esteja selecionado.
+
+[[images/adicao-atividades-icon.png|height="200"]]
 
 === Atividade em Papel ===
 Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
@@ -158,3 +162,9 @@ O status inicial de atividades em papel é <b>Finalizado em Papel</b>.
 === Atividade Online ===
 Atividades Online são atividades iniciadas diretamente no Sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
 Esse modelo de atividade é identificada pela imagem [[images/atividade-online-icon.png|height="200"]].
+
+[[images/selecao-atividades-adicao.png|height="200"]]
+
+Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas porem todos receberam a mesma data de realização e aferidor.
+
+[[images/selecao-atividades-adicao.png|height="200"]]
