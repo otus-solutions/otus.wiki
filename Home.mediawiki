@@ -127,3 +127,16 @@ Rio Grande do Sul(RS)
 A área atividades tem como intuito disponibilizar acesso a todos os formulários do participantes, incluindo formulário que contenham informações referentes a laboratório.
 
 [[images/menu-atividades.png|height="200"]]
+
+= Atividades = 
+São consideradas atividades todos os formulários atrelados a um determinado participante.
+
+== Adição de Atividades ==
+Para realizar a adição de uma atividades é necessario previamente selecionar um participante. Existem dois tipos de atividades disponiveis para adição: Atividade em Papel, Atividade Online.
+
+=== Atividade em Papel ===
+Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade Em Papel</b>.
+Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon-atividades.png|height="200"]].
+
+=== Atividade Online ===
+
