@@ -135,8 +135,15 @@ São consideradas atividades todos os formulários atrelados a um determinado pa
 Para realizar a adição de uma atividades é necessario previamente selecionar um participante. Existem dois tipos de atividades disponiveis para adição: Atividade em Papel, Atividade Online.
 
 === Atividade em Papel ===
-Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade Em Papel</b>.
+Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
 Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon.png|height="200"]].
+
+Ao realizar a adição de uma atividade do tipo <b>Atividade em Papel</b> a mesma recebera como data de realização o valor informado pelo entrevistador durante a adição da mesmo.
+
+[[images/adicao-atividade-papel.png|height="200"]]
+
+O aferidor responsável pela aplicação do formulário em papel tambem deve ser informado e previamente cadastrado no Sistema Otus.
+Ambos os dados, data e aferidor são obrigatórios para adição de formulários em papel.
 
 === Atividade Online ===
 
