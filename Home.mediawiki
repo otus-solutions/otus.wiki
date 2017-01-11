@@ -153,5 +153,8 @@ A busca pelo aferidor deve ser feita pelo nome.
 
 Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas porem todos receberam a mesma data de realização e aferidor.
 
-=== Atividade Online ===
+O status inicial de atividades em papel é <b>Finalizado em Papel</b>.
 
+=== Atividade Online ===
+Atividades Online são atividades iniciadas diretamente no Sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
+Esse modelo de atividade é identificada pela imagem [[images/atividade-online-icon.png|height="200"]].
