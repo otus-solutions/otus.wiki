@@ -165,4 +165,4 @@ Esse modelo de atividade é identificada pela imagem [[images/atividade-online-i
 
 [[images/selecao-atividades-adicao.png|height="200"]]
 
-Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas porem todos receberam a mesma data de realização e aferidor.
+Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas.
