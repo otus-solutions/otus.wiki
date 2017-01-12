@@ -175,10 +175,12 @@ Após a seleção de um participante suas atividades serão listadas.
 Essa listagem tem como intuito apresentar todos os formulários já adicionado a um determinado participante.
 Os itens apresentados são selecionaveis e desta forma possibilitam a realização de ações especificas.
 
-[[images/acoes-atividades.png|height="200"]]
+[[images/acoes-atividade.png|height="200"]]
 
 == Remoção == 
-Para realizar a remoção de uma ou mais atividades, após seleção da mesma, é disponibilizada a ação excluir, no canto superior direito, identificada pelo icone [[images/remove-atividade.png|height="200"]]
+Para realizar a remoção de uma ou mais atividades, após seleção da mesma, é disponibilizada a ação excluir, no canto superior direito, identificada pelo icone [[images/remove-atividade.png|height="200"]].
+
+Atividades são removidas lógicamente, desta maneira mesmo apos a operação realizada é possivel realizar sua recuperção.
 
 
 
