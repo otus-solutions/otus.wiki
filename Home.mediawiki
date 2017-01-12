@@ -166,3 +166,20 @@ Esse modelo de atividade é identificada pela imagem [[images/atividade-online-i
 [[images/selecao-atividades-adicao.png|height="200"]]
 
 Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas.
+
+== Listagem de Atividades ==
+Após a seleção de um participante suas atividades serão listadas.
+
+[[images/listagem-atividades.png|height="200"]]
+
+Essa listagem tem como intuito apresentar todos os formulários já adicionado a um determinado participante.
+Os itens apresentados são selecionaveis e desta forma possibilitam a realização de ações especificas.
+
+[[images/acoes-atividades.png|height="200"]]
+
+== Remoção == 
+Para realizar a remoção de uma ou mais atividades, após seleção da mesma, é disponibilizada a ação excluir, no canto superior direito, identificada pelo icone [[images/remove-atividade.png|height="200"]]
+
+
+
+
