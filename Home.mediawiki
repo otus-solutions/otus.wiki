@@ -180,7 +180,7 @@ Os itens apresentados são selecionaveis e desta forma possibilitam a realizaç�
 == Remoção == 
 Para realizar a remoção de uma ou mais atividades, após seleção da mesma, é disponibilizada a ação excluir, no canto superior direito, identificada pelo icone [[images/remove-atividade.png|height="200"]].
 
-
+Atividades são removidas lógicamente, desta maneira mesmo apos a operação realizada é possivel realizar sua recuperção.
 
 
 
