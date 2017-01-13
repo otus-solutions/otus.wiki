@@ -182,6 +182,17 @@ Para realizar a remoção de uma ou mais atividades, após seleção da mesma, �
 
 <b>Atividades são removidas lógicamente</b>, desta maneira mesmo apos a operação realizada é possivel realizar sua recuperção.
 
+== Detalhes == 
+Informações detalhadas de uma atividade estão disponiveis através do menu <b>Detalhes</b>, disponivel no canto superior direito, após a seleção de uma atividade.
+Essa ação é identificada pelo icone [[images/detalhes-atividade.png|height="200"]].
 
+[[images/acoes-atividade.png|height="200"]]
+[[images/detalhes-atividade-menu.png|height="200"]]
 
+=== Histórico de Atividade === 
+Uma atividade pode assumir varios estados, dependendo do momento e das ações que são realizadas sobre a mesma. A troca de estados é registrada e disponibilizada para consultada na área <b>Histórico</b>, acessivel através do menu <b>Detalhes</b>, localizado no canto superior direito, após a seleção de uma atividade.
 
+==== Fluxo de Atividade ====
+Uma atividade pode assumir diversos fluxos de preenchimento. Tornando possivel salvar e/ou finalizar uma atividade multiplas vezes. Exemplo de um fluxo de dois tipos de atividades, <b>Online</b> e <b>Em Papel</b>:
+
+[[images/fluxo-atividade.png|height="200"]]
