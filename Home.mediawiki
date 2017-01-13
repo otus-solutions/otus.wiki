@@ -198,7 +198,22 @@ Uma atividade pode assumir diversos fluxos de preenchimento. Tornando possivel s
 [[images/fluxo-atividade.png|height="200"]]
 
 == Entrevista == 
-Após a adição de uma atividade é possivel utiliza-la em uma entrevista. Para realizar essa operação é necessário selecionar a atividade desejada e utilizar a ação <b>Preencher Atividade</b>, localizada no canto superior direito, identificada pelo icone [[images/preencher-atividade-icone.png|height="200"]]
+Após a adição de uma atividade é possivel utiliza-la em uma entrevista. Para realizar essa operação é necessário selecionar a atividade desejada e utilizar a ação <b>Preencher Atividade</b>, localizada no canto superior direito, identificada pelo icone [[images/preencher-atividade-icone.png|height="200"]].
 
 [[images/acoes-atividade.png|height="200"]]
 
+Ao iniciar uma entrevista o usuário será direcionado para uma página exclusiva, evitando assim informações desnecessarias ao processo.
+
+[[images/inicializacao-entrevista.png|height="200"]]
+
+=== Navegação entre Questões === 
+Durante a realização de uma entrevista a navegação entre questões é realizada utilizando a barra de controle, e suas respectivas funções [[images/atividade-avancar.png|height="200"]] (Avançar) ou [[images/atividade-voltar.png|height="200"]] (Voltar).
+
+[[images/preenchimento-atividade-questao-generica.png|height="200"]]
+
+Ao realizar a navegação, Avançando ou Voltando, a resposta é validada e, caso resposta positiva, aplicada ao formulário. Caso exista uma regra de navegação, ela será aplicada neste momento, direcionando o usuário ao fluxo baseado em suas respectivas respostas.
+
+=== Salvar Entrevista === 
+Durante a realização de uma entrevista é possivel salvar os dados sem realizar a finalização da mesma.
+Esse processo irá armazenar as informações e adicionar o estatus de Salvo à atividade.
+A ação de salvar é indicada pelo icone [[images/salvar-atividade-icone.png|height="200"]].
