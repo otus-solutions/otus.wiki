@@ -213,7 +213,16 @@ Durante a realização de uma entrevista a navegação entre questões é realiz
 
 Ao realizar a navegação, Avançando ou Voltando, a resposta é validada e, caso resposta positiva, aplicada ao formulário. Caso exista uma regra de navegação, ela será aplicada neste momento, direcionando o usuário ao fluxo baseado em suas respectivas respostas.
 
-=== Salvar Entrevista === 
+=== Salvar === 
 Durante a realização de uma entrevista é possivel salvar os dados sem realizar a finalização da mesma.
 Esse processo irá armazenar as informações e adicionar o estatus de Salvo à atividade.
 A ação de salvar é indicada pelo icone [[images/salvar-atividade-icone.png|height="200"]].
+
+=== Cancelar ===
+A ação de <b>Cancelar</b> pode ser realizada durante o preenchimento de uma atividade, caso isso seja feito, <b>TODOS OS DADOS ALTERADOS, ADICIONADOS OU REMOVIDOS SERÃO PERDIDOS e nenhum log será gerado.</b>
+
+=== Finalizar ===
+Após realizar todo o preenchimento da Atividade a funcionalidade de <b>Finalizar</b> torna-se disponivel.
+A Finalização de uma atividade tem como objetivo definir o seu fechamento do processo, quando isso ocorre, todas as alterações são salvas e são adicionados log para identificar a troca de estatus.
+
+[[images/finalizacao-atividade.png|height="200"]].
