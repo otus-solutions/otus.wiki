@@ -206,7 +206,7 @@ Ao iniciar uma entrevista o usuário será direcionado para uma página exclusiv
 
 [[images/inicializacao-entrevista.png|height="200"]]
 
-=== Navegação entre Questões === 
+=== Navegação === 
 Durante a realização de uma entrevista a navegação entre questões é realizada utilizando a barra de controle, e suas respectivas funções [[images/atividade-avancar.png|height="200"]] (Avançar) ou [[images/atividade-voltar.png|height="200"]] (Voltar).
 
 [[images/preenchimento-atividade-questao-generica.png|height="200"]]
