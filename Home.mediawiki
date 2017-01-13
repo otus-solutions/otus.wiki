@@ -196,3 +196,9 @@ Uma atividade pode assumir varios estados, dependendo do momento e das ações q
 Uma atividade pode assumir diversos fluxos de preenchimento. Tornando possivel salvar e/ou finalizar uma atividade multiplas vezes. Exemplo de um fluxo de dois tipos de atividades, <b>Online</b> e <b>Em Papel</b>:
 
 [[images/fluxo-atividade.png|height="200"]]
+
+== Entrevista == 
+Após a adição de uma atividade é possivel utiliza-la em uma entrevista. Para realizar essa operação é necessário selecionar a atividade desejada e utilizar a ação <b>Preencher Atividade</b>, localizada no canto superior direito, identificada pelo icone [[images/preencher-atividade-icone.png|height="200"]]
+
+[[images/acoes-atividade.png|height="200"]]
+
