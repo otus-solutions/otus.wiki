@@ -226,3 +226,12 @@ Após realizar todo o preenchimento da Atividade a funcionalidade de <b>Finaliza
 A Finalização de uma atividade tem como objetivo definir o seu fechamento do processo, quando isso ocorre, todas as alterações são salvas e são adicionados log para identificar a troca de estatus.
 
 [[images/finalizacao-atividade.png|height="200"]].
+
+=== Respostas ===
+Durante o preenchimento de uma atividade cada questão pode ser respondida de duas maneiras, com a <b>Resposta</b> ou com <b>Metadado</b>.
+Ambos são mutualmente exclusivos, portanto quando um é selecionado o outro é automaticamente removido. <b>Não é possivel existir, em uma mesma questão, um resposta e um metadado.</b>
+
+[[images/questao-metadado-comentario.png|height="200"]].
+
+=== Comentários ===
+
