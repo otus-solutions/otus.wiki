@@ -233,5 +233,6 @@ Ambos são mutualmente exclusivos, portanto quando um é selecionado o outro é 
 
 [[images/questao-metadado-comentario.png|height="200"]].
 
-=== Comentários ===
-
+=== Remover ===
+Alguns tipos de questão não possibilitam a remoção de uma resposta dada de maneira comum. Quando uma questão do tipo texto é respondida, seu conteudo pode ser removido manualmente caso seja necessário, porem questões do tipo <b>Seleção Unica</b> não possibilitam o "desmarcar" de uma resposta dada.
+Caso seja necessário remover uma reposta dada, um metadado selecionado ou um comentário realizado é possivel utilizar o menu de remoção, disponivel a direita da questão corrente e identificado pelo icone [[images/menu-remocao-resposta.png|height="200"]]. 
