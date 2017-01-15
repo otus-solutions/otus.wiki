@@ -1,8 +1,8 @@
 = Requisitos Técnicos =
-Antes de realizar o primeiro uso do sistema é importante garantir que todas os requisitos basicos foram garantidos.
+Antes de realizar o primeiro uso do sistema é importante garantir que todos os requisitos básicos foram garantidos.
 
 == Navegador ==
-A plataforma Otus é homologada para o navegador <b>Google Chrome versão superior a 52+</b>. Para descobrir sua versão do seu navegação utilize o menu de opções:
+A plataforma Otus é homologada para o navegador <b>Google Chrome versão superior a 52+</b>. Para descobrir a versão do seu navegador utilize o menu de opções:
 
 [[images/versao-google-chrome.gif|height="200"]]
 
@@ -10,20 +10,20 @@ A plataforma Otus é homologada para o navegador <b>Google Chrome versão superi
 Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade esta sendo tratada e em breve será resolvida.
 
 = Configuração Inicial =
-Após inicializar o Servidor, que será responsavel pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos servições disponiveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma pagina de Configuração Inicial. As configurações existentes nessa tela são basicas e essenciais para utilização do Sistema.
+Após inicializar o Servidor que será responsável pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos servições disponíveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma página de Configuração Inicial. As configurações existentes nessa tela são básicas e essenciais para utilização do Sistema.
 
 <blockquote>
- A Configuração Inicial será apresentada somente quando o Sistema não foi inicializado, portanto esse 
+ A Configuração Inicial será apresentada somente quando o Sistema for inicializado pela primeira vez portanto, esse 
  procedimento somente será realizado uma vez pelo administrador do Sistema.
 </blockquote>
 
 == Administrador ==
-Ao realizar a configuração inicial o Sistema torna obrigatória a definição de um usuário administrador. Esse usuário será unico, não poderá ser desabilitado e receberá notificações de comportamento do Sistema por email.
+Ao realizar a configuração inicial o Sistema torna obrigatória a definição de um usuário administrador. Esse usuário será único, não poderá ser desabilitado e receberá notificações de comportamento do Sistema por e-mail.
 
 [[images/configuracao-administrador.png|height="50"]]
 
 <blockquote>
-Armazene com segurança as informações de acesso para esse usuário
+Armazene com segurança as informações de acesso para esse usuário.
 </blockquote>
 
 == Projeto ==
@@ -32,31 +32,31 @@ Utilizado para informar o nome do projeto em construção.
 [[images/configuracao-projeto.png|height="200"]]
 
 == Domínio ==
-Ao criar um novo projeto o mesmo deve ser registrado em um domínio, Otus Domain.O Domínio fornecerá interface para gerência de uma série de recursos administrativos do respectivo projeto. <br />
+Ao criar um novo projeto o mesmo deve ser registrado em um domínio: Otus Domain. O Domínio fornecerá a interface para gerência de uma série de recursos administrativos do respectivo projeto. <br />
 
 Informe o endereço completo para acesso a url do domínio, ex: <br />
 https://api-domain.com.br
 
-Caso o mesmo possui uma porta especifica adicione ao endereço, ex: <br />
+Caso o mesmo possua uma porta especifica adicione ao endereço, ex: <br />
 http://api-domain.com.br:8080
 
-O sistema ira comunicar-se com o respectivo domínio, caso o mesmo não esteja acessível será apresentada uma mensagem de erro. 
+O sistema irá comunicar-se com o respectivo domínio, caso o mesmo não esteja acessível será apresentada uma mensagem de erro. 
 
 [[images/configuracao-email.png|height="200"]]
 
-== Email ==
-O sistema utiliza emails como padrão de comunicação. É essencial o fornecimento de um serviço de e-mails válido para realizar essa comunicação.
+== E-mail ==
+O sistema utiliza e-mails como padrão de comunicação. É essencial o fornecimento de um serviço de e-mails válido para realizar essa comunicação.
 
 [[images/configuracao-email.png|height="200"]]
 
-'''Prefixo para Emails:''' O valor informado sera utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado afim de facilitar filtros e buscas por assuntos relacionados em sua ferramenta de e-mails. <br/>
+'''Prefixo para Emails:''' O valor informado será utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado com o objetivo de facilitar filtros e buscas por assuntos relacionados em sua ferramenta de e-mails. <br/>
 '''Email:''' Conta de e-mail que será utilizado no serviço.<br/>
 '''Senha:''' Senha da conta de e-mail informada.<br/>
 
 <blockquote>
-Para facilitar a utilização e evitar a necessidade da utilização de um servidor de
-SMTP dedicado, indicamos a utilização de uma conta de email GMAIL.
-Para utilizar esse recurso você deve ativar a utilização de [https://support.google.com/accounts/answer/6010255?hl=pt-BR aplicativos menos seguros].
+Para facilitar a utilização e evitar a necessidade da de um servidor de
+SMTP dedicado indicamos o uso de uma conta de e-mail GMAIL.
+Para utilizar esse recurso você deve ativar a função: [https://support.google.com/accounts/answer/6010255?hl=pt-BR aplicativos menos seguros].
 </blockquote>
 
 = Cadastramento de Usuário =
@@ -65,36 +65,36 @@ O cadastramento de usuários no Sistema Otus é feito em duas etapas.
 # Solicitação de Acesso
 # Autorização de Acesso
 
-Esse duplo procedimento tem como intuito evitar o acesso a informações sensiveis, como senhas de usuários.
+Esse duplo procedimento tem como objetivo evitar o acesso a informações sensíveis, como senhas de usuários.
 
 == Solicitação de Acesso == 
-O solicitação de acesso é feita atraves do preenchimento do formulário de cadatramento. Esse formulário deve ser <b>preenchido com dados reais.</b>
+A solicitação de acesso é feita através do preenchimento do formulário de cadastramento. Esse formulário deve ser <b>preenchido com dados reais.</b>
 
-O acesso ao formulário é feito através do botão <b>cadastrar-se</b> e direciona o usuário a respectivo formulário.
+O acesso ao formulário é feito através do botão <b>cadastrar-se</b> e direciona o usuário ao respectivo formulário.
 
 <blockquote>
-O acesso ao sistema somente será possivel após a etapa de <b>Autorização de Acesso</b>.
+O acesso ao sistema somente será possível após a etapa de <b>Autorização de Acesso</b>.
 <b>O e-mail informado deve ser de uso constante pois toda a comunicação do sistema será feita através dele.</b>
 </blockquote>
 
 [[images/cadastramento-usuario.png|height="200"]]
 
 == Autorização de Acesso ==
-Após a Solicitação de Acesso de um usuário o mesmo deverá ser Autorizado por um usuário com acesso, e permissões para tal tarefa, no Sistema Otus Domain.
+Toda Solicitação de Acesso deverá ser Autorizada por um usuário com acesso e permissões para tal tarefa no Sistema Otus Domain.
 
-O acesso ao sistema pode ser revogado a qualquer momento por um usuário com acesso, e permissões para tal tarefa, no Sistema Otus Domain.
+O acesso ao sistema pode ser revogado a qualquer momento por um usuário com acesso e permissões para tal tarefa no Sistema Otus Domain.
 
 = Autenticação =
-O processo de autenticação de acesso ao Sistema Otus ocorre através da sua página inicial. 
+O processo de autenticação de acesso ao Sistema Otus ocorre através de sua página inicial. 
 Deverão ser informados e-mail e senha.
 
 <blockquote>
-Evite logar-se em mais de uma maquina ou mesmo tempo. Essa atitude pode colocar a segurança e confiança dos seus dados em risco.<br>
-<b>O Sistema possui mecanismos para identificar e registar multiplos logins e fazer com que problemas relacionados aos mesmos sejam identificáveis.</b>
+Evite logar-se em mais de um dispositivo ou mesmo tempo. Essa atitude pode colocar a segurança e confiança dos seus dados em risco.<br>
+<b>O Sistema possui mecanismos para identificar e registar múltiplos logins e fazer com que problemas relacionados aos mesmos sejam identificáveis.</b>
 </blockquote>
 
 == Identificação de Usuário == 
-Após realizar a autenticação no Sistema Otus o usuário será identificado pelo seu nome, localizado no canto superior direito do menu da aplicação.
+Após realizar a autenticação no Sistema Otus o usuário será identificado pelo seu nome localizado no canto superior direito do menu da aplicação.
 
 [[images/toolbar.png|height="200"]]
 
@@ -107,23 +107,23 @@ Um participante é definido basicamente pelos seguintes valores:
 * Sexo
 
 == Busca Rápida ==
-Tem como intuito fornecer ao usuário um acesso a consultas rapidas utilizando os valores <b>Nome</b> ou <b>Número de Recrutamento</b>.
+Tem como objetivo fornecer ao usuário um acesso a consultas rápidas utilizando os valores <b>Nome</b> ou <b>Número de Recrutamento</b>.
 A busca considera a aplicação do valor informado em qualquer parte do campo, ex:
 
 [[images/busca-rapida.png|height="200"]]
 
-No exemplo acima, o valor informado é <b>Mari</b> e os resultados encontrados possuem o valor definido em meio a sua sentença: Gislaine <b>Mari</b>no.
+No exemplo acima o valor informado é <b>Mari</b> e os resultados encontrados possuem o valor definido em meio a sua sentença: Gislaine <b>Mari</b>no.
 
 === Seleção de Participante ===
-Para realizar a seleção do participante somente é necessario clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção de um participante você será direcionado para a página de atividades.
+Para realizar a seleção do participante basta clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção do mesmo você será direcionado para a página de atividades.
 
 = Menu de Navegação = 
-O Menu de Navegação tem como intuito disponibilizar o acesso rápido a multiplas áreas do Sistema. Juntamente com a navegação apresentar informações básicas para auxiliar o uso.
+O Menu de Navegação tem como finalidade disponibilizar o acesso rápido a múltiplas áreas do Sistema e juntamente com isso, apresentar informações básicas para auxiliar o uso.
 
 [[images/menu-lateral.png|height="200"]]
 [[images/menu-lateral-aberto.png|height="200"]]
 
-A identificação do participante, apresentada no canto superior esquerdo, é composta por:
+A identificação do participante apresentada no canto superior esquerdo é composta por:
 
 <b>Nome do Participante</b><br />
 Rozalino Correa Moraes
@@ -135,7 +135,7 @@ Rozalino Correa Moraes
 Rio Grande do Sul(RS)
 
 == Atividades == 
-A área atividades tem como intuito disponibilizar acesso a todos os formulários do participantes, incluindo formulário que contenham informações referentes a laboratório.
+A área atividades tem como intuito disponibilizar acesso a todos os formulários do participante, incluindo formulários que contenham informações referentes a laboratório.
 
 [[images/menu-atividades.png|height="200"]]
 
@@ -143,21 +143,21 @@ A área atividades tem como intuito disponibilizar acesso a todos os formulário
 São consideradas atividades todos os formulários atrelados a um determinado participante.
 
 == Adição de Atividades ==
-Para realizar a adição de uma atividades é necessario previamente selecionar um participante. Existem dois tipos de atividades disponiveis para adição: <b>Atividade em Papel</b>, <b>Atividade Online</b>.
+Para realizar a adição de uma atividade é necessário previamente selecionar um participante. 
 
-A adição de atividades é realizada utilizando o botão flutuante disponível no canto inferior direito da tela, considerando que o participante esteja selecionado.
+A adição de atividades é realizada utilizando o botão flutuante disponível no canto inferior direito da tela, considerando que o participante esteja selecionado. Existem dois tipos de atividades disponíveis: <b>Atividade em Papel</b>, <b>Atividade Online</b>.
 
 [[images/adicao-atividades-icon.png|height="200"]]
 
 === Atividade em Papel ===
-Atividades em papel são atividades que que foram preenchidas primeiramente em papel, sem utilização do Sistema, portanto já foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
+Atividades em papel são atividades que que foram preenchidas primeiramente em papel sem utilização do Sistema portanto, foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
 Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon.png|height="200"]].
 
-Ao realizar a adição de uma atividade do tipo <b>Atividade em Papel</b> a mesma recebera como data de realização o valor informado pelo entrevistador durante a adição da mesmo.
+Ao realizar a adição de uma atividade do tipo <b>Atividade em Papel</b> a mesma receberá como data de realização o valor informado pelo entrevistador durante a criação da mesmo (data em que o formulário em papel foi preenchido).
 
 [[images/adicao-atividade-papel.png|height="200"]]
 
-O aferidor responsável pela aplicação do formulário em papel tambem deve ser informado e previamente cadastrado no Sistema Otus.
+O aferidor responsável pela aplicação do formulário em papel também deve ser informado e previamente cadastrado no Sistema Otus.
 Ambos os dados, data e aferidor são obrigatórios para adição de formulários em papel.
 
 <blockquote>
@@ -166,54 +166,54 @@ A busca pelo aferidor deve ser feita pelo nome.
 
 [[images/selecao-atividades-adicao.png|height="200"]]
 
-Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas porem todos receberam a mesma data de realização e aferidor.
+Selecione qual atividade deseja adicionar. Múltiplas atividades podem ser adicionadas porém todos receberam a mesma data de realização e aferidor.
 
-O status inicial de atividades em papel é <b>Finalizado em Papel</b>.
+O status inicial de atividades em papel é <b>Realizado em Papel</b>.
 
 === Atividade Online ===
-Atividades Online são atividades iniciadas diretamente no Sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
+Atividades Online são atividades iniciadas diretamente no sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em online</b>.
 Esse modelo de atividade é identificada pela imagem [[images/atividade-online-icon.png|height="200"]].
 
 [[images/selecao-atividades-adicao.png|height="200"]]
 
-Selecione qual a atividade que deseja adicionar. Multiplas atividades podem ser adicionadas.
+Selecione qual atividade deseja adicionar. Múltiplas atividades podem ser adicionadas.
 
-== Listagem de Atividades ==
+== Lista de Atividades ==
 Após a seleção de um participante suas atividades serão listadas.
 
 [[images/listagem-atividades.png|height="200"]]
 
-Essa listagem tem como intuito apresentar todos os formulários já adicionado a um determinado participante.
-Os itens apresentados são selecionaveis e desta forma possibilitam a realização de ações especificas.
+Essa listagem irá apresentar todos os formulários já adicionados a um determinado participante.
+Os itens apresentados são selecionáveis e desta forma possibilitam a realização de ações especificas.
 
 [[images/acoes-atividade.png|height="200"]]
 
 == Remoção == 
-Para realizar a remoção de uma ou mais atividades, após seleção da mesma, é disponibilizada a ação excluir, no canto superior direito, identificada pelo icone [[images/remove-atividade.png|height="200"]].
+Para realizar a remoção de uma ou mais atividades basta realizar a seleção da(s) mesma(s) e clicar na ação excluir no canto superior direito identificada pelo ícone [[images/remove-atividade.png|height="200"]].
 
-<b>Atividades são removidas lógicamente</b>, desta maneira mesmo apos a operação realizada é possivel realizar sua recuperção.
+<b>Atividades são removidas logicamente</b>, desta maneira mesmo após a exclusão será possível realizar sua recuperação.
 
 == Detalhes == 
-Informações detalhadas de uma atividade estão disponiveis através do menu <b>Detalhes</b>, disponivel no canto superior direito, após a seleção de uma atividade.
-Essa ação é identificada pelo icone [[images/detalhes-atividade.png|height="200"]].
+Informações detalhadas de uma atividade estão disponíveis através do menu <b>Detalhes</b>, localizado no canto superior direito após a seleção da atividade.
+Essa ação é identificada pelo ícone [[images/detalhes-atividade.png|height="200"]].
 
 [[images/acoes-atividade.png|height="200"]]
 [[images/detalhes-atividade-menu.png|height="200"]]
 
-=== Histórico de Atividade === 
-Uma atividade pode assumir varios estados, dependendo do momento e das ações que são realizadas sobre a mesma. A troca de estados é registrada e disponibilizada para consultada na área <b>Histórico</b>, acessivel através do menu <b>Detalhes</b>, localizado no canto superior direito, após a seleção de uma atividade.
+=== Histórico da Atividade === 
+Uma atividade pode assumir vários estados dependendo do momento e das ações que são realizadas sobre a mesma. A troca de estados é registrada e pode ser consultada na área <b>Histórico</b>, acessível através do menu <b>Detalhes</b>, localizado no canto superior direito, após a seleção da atividade.
 
 ==== Fluxo de Atividade ====
-Uma atividade pode assumir diversos fluxos de preenchimento. Tornando possivel salvar e/ou finalizar uma atividade multiplas vezes. Exemplo de um fluxo de dois tipos de atividades, <b>Online</b> e <b>Em Papel</b>:
+Uma atividade pode assumir diversos fluxos de preenchimento, tornando possível salvar e/ou finalizar uma atividade múltiplas vezes. Exemplo de um fluxo de dois tipos de atividades, <b>Online</b> e <b>Em Papel</b>:
 
 [[images/fluxo-atividade.png|height="200"]]
 
 == Entrevista == 
-Após a adição de uma atividade é possivel utiliza-la em uma entrevista. Para realizar essa operação é necessário selecionar a atividade desejada e utilizar a ação <b>Preencher Atividade</b>, localizada no canto superior direito, identificada pelo icone [[images/preencher-atividade-icone.png|height="200"]].
+Após a adição de uma atividade é possível utilizá-la em uma entrevista. Para realizar essa operação é necessário selecionar a atividade desejada e utilizar a ação <b>Preencher Atividade</b>, localizada no canto superior direito, identificada pelo ícone [[images/preencher-atividade-icone.png|height="200"]].
 
 [[images/acoes-atividade.png|height="200"]]
 
-Ao iniciar uma entrevista o usuário será direcionado para uma página exclusiva, evitando assim informações desnecessarias ao processo.
+Ao iniciar uma entrevista o usuário será direcionado para uma página exclusiva, evitando assim informações desnecessárias ao processo.
 
 [[images/inicializacao-entrevista.png|height="200"]]
 
@@ -222,31 +222,31 @@ Durante a realização de uma entrevista a navegação entre questões é realiz
 
 [[images/preenchimento-atividade-questao-generica.png|height="200"]]
 
-Ao realizar a navegação, Avançando ou Voltando, a resposta é validada e, caso resposta positiva, aplicada ao formulário. Caso exista uma regra de navegação, ela será aplicada neste momento, direcionando o usuário ao fluxo baseado em suas respectivas respostas.
+Ao realizar a navegação Avançando ou Voltando, a resposta é validada e caso positiva é aplicada ao formulário. Caso exista uma regra de navegação ela será aplicada neste momento, direcionando o usuário ao fluxo baseado em suas respectivas respostas.
 
 === Salvar === 
-Durante a realização de uma entrevista é possivel salvar os dados sem realizar a finalização da mesma.
-Esse processo irá armazenar as informações e adicionar o estatus de Salvo à atividade.
-A ação de salvar é indicada pelo icone [[images/salvar-atividade-icone.png|height="200"]].
+Durante a realização de uma entrevista é possível salvar os dados sem realizar a finalização da mesma.
+Esse processo irá armazenar as informações e adicionar o <i>status</i> de Salvo à atividade.
+A ação salvar é indicada pelo ícone [[images/salvar-atividade-icone.png|height="200"]].
 
 === Cancelar ===
-A ação de <b>Cancelar</b> pode ser realizada durante o preenchimento de uma atividade, caso isso seja feito, <b>TODOS OS DADOS ALTERADOS, ADICIONADOS OU REMOVIDOS SERÃO PERDIDOS e nenhum log será gerado.</b>
+A ação de <b>Cancelar</b> pode ser realizada durante o preenchimento de uma atividade caso isso seja feito, <b>TODOS OS DADOS ALTERADOS, ADICIONADOS OU REMOVIDOS SERÃO PERDIDOS e nenhum log será gerado.</b>
 
 === Finalizar ===
-Após realizar todo o preenchimento da Atividade a funcionalidade de <b>Finalizar</b> torna-se disponivel.
-A Finalização de uma atividade tem como objetivo definir o seu fechamento do processo, quando isso ocorre, todas as alterações são salvas e são adicionados log para identificar a troca de estatus.
+Após realizar todo o preenchimento da atividade a funcionalidade de <b>Finalizar</b> torna-se disponível.
+A finalização de uma atividade tem como objetivo definir o fechamento do processo, quando isso ocorre todas as alterações são salvas e adicionados logs para identificar a troca de <i>status</i>.
 
 [[images/finalizacao-atividade.png|height="200"]].
 
 === Respostas ===
-Durante o preenchimento de uma atividade cada questão pode ser respondida de duas maneiras, com a <b>Resposta</b> ou com <b>Metadado</b>.
-Ambos são mutualmente exclusivos, portanto quando um é selecionado o outro é automaticamente removido. <b>Não é possivel existir, em uma mesma questão, um resposta e um metadado.</b>
+Durante o preenchimento de uma atividade cada questão pode ser respondida de duas maneiras, com a <b>Resposta</b> ou com <b>Metadado</b>. De acordo com cada formulário podem haver questões que não possuem metadado.
+Ambos são mutualmente exclusivos, portanto quando um é selecionado o outro é automaticamente removido. <b>Não é possível existir, em uma mesma questão, uma resposta e um metadado.</b>
 
 [[images/questao-metadado-comentario.png|height="200"]].
 
 === Limpar ===
-Alguns tipos de questão não possibilitam a remoção de uma resposta dada. Quando uma questão do tipo texto é respondida, seu conteudo pode ser removido manualmente caso seja necessário, porem questões do tipo <b>Seleção Unica</b> não possibilitam o "desmarcar" de uma resposta dada.
-Caso seja necessário remover uma reposta dada, um metadado selecionado ou um comentário realizado é possivel utilizar o <b>Menu de Limpeza</b>, disponivel a direita da questão corrente e identificado pelo icone [[images/menu-remocao-resposta.png|height="200"]]. 
-Atraves desse menu é possivel remover, da esquerda para a direita, Resposta da Questão, Metadado, Comentário.
+Alguns tipos de questão não possibilitam a remoção de uma resposta dada. Quando uma questão do tipo texto é respondida, seu conteúdo pode ser removido manualmente caso seja necessário, porem questões do tipo <b>Seleção Unica</b> não possibilitam o "desmarcar" de uma resposta dada.
+Caso seja necessário remover uma reposta dada, um metadado selecionado ou um comentário realizado é possível utilizar o <b>Menu de Limpeza</b>, disponível à direita da questão corrente e identificado pelo ícone [[images/menu-remocao-resposta.png|height="200"]]. 
+Através desse menu é possível remover, da esquerda para a direita: Resposta da Questão, Metadado, Comentário.
 
 [[images/menu-limpar-questao-aberto.png|height="200"]]. 
