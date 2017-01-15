@@ -2,11 +2,12 @@
 Antes de realizar o primeiro uso do sistema é importante garantir que todas os requisitos basicos foram garantidos.
 
 == Navegador ==
-A plataforma Otus é homologada para o navegador Google Chrome versão superior a 52+.
-Para descobrir sua versão do seu navegação utilize o menu de opções:
+A plataforma Otus é homologada para o navegador <b>Google Chrome versão superior a 52+</b>. Para descobrir sua versão do seu navegação utilize o menu de opções:
+
 [[images/versao-google-chrome.gif|height="200"]]
 
-
+== Google Tradutor ==
+Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade esta sendo tratada e em breve será resolvida.
 
 = Configuração Inicial =
 Após inicializar o Servidor, que será responsavel pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos servições disponiveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma pagina de Configuração Inicial. As configurações existentes nessa tela são basicas e essenciais para utilização do Sistema.
