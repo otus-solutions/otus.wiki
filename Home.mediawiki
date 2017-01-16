@@ -7,10 +7,10 @@ A plataforma Otus é homologada para o navegador <b>Google Chrome versão superi
 [[images/versao-google-chrome.gif|height="200"]]
 
 == Google Tradutor ==
-Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade esta sendo tratada e em breve será resolvida.
+Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade está sendo tratada e em breve será resolvida.
 
 = Configuração Inicial =
-Após inicializar o Servidor que será responsável pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos servições disponíveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma página de Configuração Inicial. As configurações existentes nessa tela são básicas e essenciais para utilização do Sistema.
+Após inicializar o Servidor que será responsável pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos serviços disponíveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma página de Configuração Inicial. As configurações existentes nessa tela são básicas e essenciais para utilização do Sistema.
 
 <blockquote>
  A Configuração Inicial será apresentada somente quando o Sistema for inicializado pela primeira vez portanto, esse 
@@ -49,8 +49,8 @@ O sistema utiliza e-mails como padrão de comunicação. É essencial o fornecim
 
 [[images/configuracao-email.png|height="200"]]
 
-'''Prefixo para Emails:''' O valor informado será utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado com o objetivo de facilitar filtros e buscas por assuntos relacionados em sua ferramenta de e-mails. <br/>
-'''Email:''' Conta de e-mail que será utilizado no serviço.<br/>
+'''Prefixo para E-mails:''' O valor informado será utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado com o objetivo de facilitar filtros e buscas por assuntos relacionados em sua ferramenta de e-mails. <br/>
+'''E-mail:''' Conta de e-mail que será utilizado no serviço.<br/>
 '''Senha:''' Senha da conta de e-mail informada.<br/>
 
 <blockquote>
@@ -89,7 +89,7 @@ O processo de autenticação de acesso ao Sistema Otus ocorre através de sua p�
 Deverão ser informados e-mail e senha.
 
 <blockquote>
-Evite logar-se em mais de um dispositivo ou mesmo tempo. Essa atitude pode colocar a segurança e confiança dos seus dados em risco.<br>
+Evite logar-se em mais de um dispositivo ao mesmo tempo. Essa atitude pode colocar a segurança e confiança dos seus dados em risco.<br>
 <b>O Sistema possui mecanismos para identificar e registar múltiplos logins e fazer com que problemas relacionados aos mesmos sejam identificáveis.</b>
 </blockquote>
 
@@ -171,7 +171,7 @@ Selecione qual atividade deseja adicionar. Múltiplas atividades podem ser adici
 O status inicial de atividades em papel é <b>Realizado em Papel</b>.
 
 === Atividade Online ===
-Atividades Online são atividades iniciadas diretamente no sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em online</b>.
+Atividades Online são atividades iniciadas diretamente no sistema. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Online</b>.
 Esse modelo de atividade é identificada pela imagem [[images/atividade-online-icon.png|height="200"]].
 
 [[images/selecao-atividades-adicao.png|height="200"]]
@@ -245,7 +245,7 @@ Ambos são mutualmente exclusivos, portanto quando um é selecionado o outro é 
 [[images/questao-metadado-comentario.png|height="200"]].
 
 === Limpar ===
-Alguns tipos de questão não possibilitam a remoção de uma resposta dada. Quando uma questão do tipo texto é respondida, seu conteúdo pode ser removido manualmente caso seja necessário, porem questões do tipo <b>Seleção Unica</b> não possibilitam o "desmarcar" de uma resposta dada.
+Alguns tipos de questão não possibilitam a remoção de uma resposta dada. Quando uma questão do tipo texto é respondida, seu conteúdo pode ser removido manualmente caso seja necessário, porem questões do tipo <b>Seleção Única</b> não possibilitam o "desmarcar" de uma resposta dada.
 Caso seja necessário remover uma reposta dada, um metadado selecionado ou um comentário realizado é possível utilizar o <b>Menu de Limpeza</b>, disponível à direita da questão corrente e identificado pelo ícone [[images/menu-remocao-resposta.png|height="200"]]. 
 Através desse menu é possível remover, da esquerda para a direita: Resposta da Questão, Metadado, Comentário.
 
