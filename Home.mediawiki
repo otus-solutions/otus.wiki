@@ -93,6 +93,7 @@ Evite logar-se em mais de um dispositivo ao mesmo tempo. Essa atitude pode coloc
 <b>O Sistema possui mecanismos para identificar e registar múltiplos logins e fazer com que problemas relacionados aos mesmos sejam identificáveis.</b>
 </blockquote>
 
+
 == Identificação de Usuário == 
 Após realizar a autenticação no Sistema Otus o usuário será identificado pelo seu nome localizado no canto superior direito do menu da aplicação.
 
@@ -133,6 +134,10 @@ Rozalino Correa Moraes
 
 <b>Centro</b><br />
 Rio Grande do Sul(RS)
+
+== Logout == 
+Para sair do sistema utilize o botão <b>Sair</b> localizado na parte superior do menu de navegação.
+[[images/logout.png|height="200"]]
 
 == Atividades == 
 A área atividades tem como intuito disponibilizar acesso a todos os formulários do participante, incluindo formulários que contenham informações referentes a laboratório.
