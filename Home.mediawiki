@@ -260,3 +260,31 @@ Caso seja necessário remover uma reposta dada, um metadado selecionado ou um co
 Através desse menu é possível remover, da esquerda para a direita: Resposta da Questão, Metadado, Comentário.
 
 [[images/menu-limpar-questao-aberto.png|height="200"]]. 
+
+== Questões ==
+O Sistema Otus da suporte a vários tipos de questões diferentes. Cada uma com suas características de entrada de dados.
+
+=== Decimal ===
+Questões do tipo decimal possibilitam que o usuário entre dados numéricos com casas decimais. O separador das casas decimais pode ser feito conforme a origem do usuário. 
+
+<b>Padrão americano</b><br/>
+Deve ser utilizado o <b>ponto</b> como separador das casas decimais.
+
+<b>Padrão brasileiro</b><br/>
+Podem ser utilizados os caracteres <b>virgula</b> ou <b>ponto</b> como separador das casas decimais. Caso seja utilizado ponto o sistema vai corrigir automaticamente para o padrão do seu pais, no caso do Brasil a virgula.
+
+Devem ser utilizados caracteres de separação somente para casa decimais. O sistema ira impedir que
+sejam utilizados separadores para centenas.Ex:<br/>
+
+<b>Certo</b>
+* Brasil: 125321,10<br/>
+* Brasil: 125321.10<br/>
+* USA: 125321.10<br/>
+
+<b>Errado</b>
+* Brasil: 125.321,10<br/>
+* USA: 125.321.10<br/>
+
+<b>O sistema vai impedir que o usuário utilize separadores que não são utilizados no seu local de origem.</b> 
+
+[[images/questao-decimal.png|height="200"]]
