@@ -303,3 +303,8 @@ Questões do tipo seleção única possibilitam que o usuário escolha <b>uma</b
 Questões do tipo Checkbox - Seleção Múltipla possibilitam que o usuário selecione mais uma das opções disponíveis, levando em consideração as validações aplicadas sobre a questão.
 
 [[images/questao-checkbox.png|height="200"]]
+
+=== Checkbox - Seleção Multipla ===
+Questões do tipo texto possibilitam que o usuário insira um texto livre. O tamanho e os caracteres não possuem restrição, considerando que não existem validações que digam o contrario.
+
+[[images/questao-texto.png|height="200"]]
