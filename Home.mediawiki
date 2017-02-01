@@ -310,6 +310,11 @@ Questões do tipo texto possibilitam que o usuário insira um texto livre. O tam
 [[images/questao-texto.png|height="200"]]
 
 === E-mail ===
-Questão do tipo e-mail garantem que o usuário somente poderá inserir um valor em um formato de e-mail valido.
+Questões do tipo e-mail garantem que o usuário somente poderá inserir um valor em um formato de e-mail valido.
 
 [[images/questao-email.png|height="200"]]
+
+=== Hora ===
+Questões de hora tem como finalidade registrar um determinado horário do dia. Possui um modelo que garante a inserção de uma hora dentro do período de <b>00:00 até 23:59</b>, em países com o modelo 24 h, e <b>1:00 até 12:00 AM/PM</b>, em países com modelo 12 h.
+
+[[images/questao-hora.png|height="200"]]
