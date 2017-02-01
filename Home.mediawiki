@@ -308,3 +308,8 @@ Questões do tipo Checkbox - Seleção Múltipla possibilitam que o usuário sel
 Questões do tipo texto possibilitam que o usuário insira um texto livre. O tamanho e os caracteres não possuem restrição, considerando que não existem validações que digam o contrario.
 
 [[images/questao-texto.png|height="200"]]
+
+=== E-mail ===
+Questão do tipo e-mail garantem que o usuário somente poderá inserir um valor em um formato de e-mail valido.
+
+[[images/questao-email.png|height="200"]]
