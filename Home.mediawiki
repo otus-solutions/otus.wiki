@@ -288,3 +288,18 @@ sejam utilizados separadores para centenas.Ex:<br/>
 <b>O sistema vai impedir que o usuário utilize separadores que não são utilizados no seu local de origem.</b> 
 
 [[images/questao-decimal.png|height="200"]]
+
+=== Inteiro ===
+Questões de número inteiro possibilitam que o usuário insira valores <b>sem casas decimais</b>. Somente são permitidos caracteres numéricos (0-9). Outros valores são bloqueados durante a digitação.
+
+[[images/questao-inteiro.png|height="200"]]
+
+=== Seleção Única ===
+Questões do tipo seleção única possibilitam que o usuário escolha <b>uma</b> opção dentre as disponíveis.
+
+[[images/questao-selecao-unica.png|height="200"]]
+
+=== Checkbox - Seleção Multipla ===
+Questões do tipo Checkbox - Seleção Múltipla possibilitam que o usuário selecione mais uma das opções disponíveis, levando em consideração as validações aplicadas sobre a questão.
+
+[[images/questao-checkbox.png|height="200"]]
