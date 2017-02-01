@@ -304,7 +304,7 @@ Questões do tipo Checkbox - Seleção Múltipla possibilitam que o usuário sel
 
 [[images/questao-checkbox.png|height="200"]]
 
-=== Checkbox - Seleção Multipla ===
+=== Texto ===
 Questões do tipo texto possibilitam que o usuário insira um texto livre. O tamanho e os caracteres não possuem restrição, considerando que não existem validações que digam o contrario.
 
 [[images/questao-texto.png|height="200"]]
