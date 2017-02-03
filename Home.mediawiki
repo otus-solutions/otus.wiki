@@ -318,3 +318,18 @@ Questões do tipo e-mail garantem que o usuário somente poderá inserir um valo
 Questões de hora tem como finalidade registrar um determinado horário do dia. Possui um modelo que garante a inserção de uma hora dentro do período de <b>00:00 até 23:59</b>, em países com o modelo 24 h, e <b>1:00 até 12:00 AM/PM</b>, em países com modelo 12 h.
 
 [[images/questao-hora.png|height="200"]]
+
+=== Data ===
+Questões de data possibilitam que o entrevistador informe uma data em um formato especifico, utilizando a inserção manual ou selecionando o valor em um calendário.
+O formato aceito é: <b>DD/MM/AAAA</b>
+<br />
+<br />
+<b>DD</b>: Dia com dois dígitos<br />
+<b>MM</b>: Mês co dois dígitos<br />
+<b>AAAA</b>: Ano com dois dígitos<br />
+
+[[images/questao-data.png|height="200"]]
+
+O modo de seleção utilizando o calendario é possivel clicando sobreo o icone 
+
+[[images/questao-data-calendario-aberto.png|height="200"]]
