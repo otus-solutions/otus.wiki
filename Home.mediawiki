@@ -345,7 +345,7 @@ São considerados itens todos os elementos que podem ser adicionados a um formul
 === Texto ===
 Itens do tipo texto são utilizadas para apresentar um texto não passível de resposta.
 
-[[images/item-texto.png|height="200"]]
+[[images/item-text.png|height="200"]]
 
 === Imagem ===
 Itens do tipo imagem são utilizadas para apresentar instruções visuais não passiveis de resposta.
