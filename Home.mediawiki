@@ -338,3 +338,17 @@ O modo de seleção utilizando o calendario é possivel clicando sobre o icone [
 Questão do tipo telefone tem como intuito realizar a entrada de números telefônicos respeitando um padrão preestabelecido. O formato aceito é <b>(XX) XXXXX-XXXX</b>. São aceitos valores com 8 ou 9 dígitos.
 
 [[images/questao-telefone.png|height="200"]]
+
+== Itens ==
+São considerados itens todos os elementos que podem ser adicionados a um formulário e não são passiveis de resposta.
+
+=== Texto ===
+Itens do tipo texto são utilizadas para apresentar um texto não passível de resposta.
+
+[[images/item-texto.png|height="200"]]
+
+=== Imagem ===
+Itens do tipo imagem são utilizadas para apresentar instruções visuais não passiveis de resposta.
+
+[[images/item-imagem.png|height="200"]]
+
