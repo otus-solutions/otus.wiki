@@ -333,3 +333,8 @@ O formato aceito é: <b>DD/MM/AAAA</b>
 O modo de seleção utilizando o calendario é possivel clicando sobre o icone [[images/calendar-icon.png|height="200"]]
 
 [[images/questao-data-calendario-aberto.png|height="200"]]
+
+=== Telefone ===
+Questão do tipo telefone tem como intuito realizar a entrada de números telefônicos respeitando um padrão preestabelecido. O formato aceito é <b>(XX) XXXXX-XXXX</b>. São aceitos valores com 8 ou 9 dígitos.
+
+[[images/questao-telefone.png|height="200"]]
