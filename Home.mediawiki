@@ -11,6 +11,17 @@ Para descobrir a versão do seu navegador utilize o menu de opções:
 
 [[images/versao-google-chrome.gif|height="200"]]
 
+== Limpeza base local ==
+Afim de melhorar a performance o sistema utiliza a base de dados disponível pelo navegador. Isso faz com que seja possível consultar informações sem a necessidade de consultar a rede múltiplas vezes.
+Após updates estruturais alguns dados não atualizados podem permanecer na base de dados do navegador. Isso ocorre principalmente com o uso de servidores de homologação, que podem sofrer esse tipo de atualização de forma mais constante. É importante realizar a limpeza da base local sempre que necessário.
+
+* Abrir console: <b>F12</b>
+* Clicar: <b>Application</b>
+* Clicar: <b>Clear storage</b>
+* Clicar: <b>Clear site data</b>
+
+[[images/clear-storage.png|height="200"]]
+
 == Google Tradutor ==
 Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade está sendo tratada e em breve será resolvida.
 
