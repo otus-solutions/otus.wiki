@@ -134,6 +134,33 @@ No exemplo acima o valor informado é <b>Mari</b> e os resultados encontrados po
 === Seleção de Participante ===
 Para realizar a seleção do participante basta clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção do mesmo você será direcionado para a página de atividades.
 
+= Laboratório =
+== Etiquetas de Laboratório ==
+=== Configuração da Impressora ===
+Esse manual foi criado para auxiliar na instalação e configuração básica da impressora <b>Zebra TLP 2844</b>.
+
+* Inicie a instalação com a impressora desconectada
+* Baixe o software <b>Zebra Setup Utilities</b> no link https://goo.gl/i58aSL.
+[[images/printer-setup1.png|height="200"]]
+
+* Execute o software a partir da pasta de downloads ou do próprio navegador
+[[images/printer-setup2.png|height="200"]]
+
+* Clique em next até chegar à tela de <b>Finish</b>. Nesse momento, conecte a impressora e espere o Windows instalar os drivers correspondentes.
+[[images/printer-setup3.png|height="200"]]
+
+* Clique em <b>Finish</b> e depois em marque a opção de executar o software como na figura abaixo
+[[images/printer-setup4.png|height="200"]]
+
+* Clique em Configure Printer Settings
+[[images/printer-setup5.png|height="200"]]
+
+* Preencha os campos conforme a figura abaixo e clique em <b>Finish</b>
+[[images/printer-setup6.png|height="200"]]
+
+
+
+
 = Menu de Navegação = 
 O Menu de Navegação tem como finalidade disponibilizar o acesso rápido a múltiplas áreas do Sistema e juntamente com isso, apresentar informações básicas para auxiliar o uso.
 
