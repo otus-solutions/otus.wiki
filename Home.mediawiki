@@ -135,7 +135,32 @@ No exemplo acima o valor informado é <b>Mari</b> e os resultados encontrados po
 Para realizar a seleção do participante basta clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção do mesmo você será direcionado para a página de atividades.
 
 = Laboratório =
+O Sistema Otus possui suporte para laboratório. Os seguintes recursos estão disponíveis: Coleta de material e identificação de tubos, Aliquotagem, transporte de amostras e upload de resultados.
+O acesso ao laboratório é possível através do menu lateral esquerdo:
+<br />
+<br />
+[[images/lab-menu.png|height="200"]]
+
+== Iniciar Laboratório ==
+O processo de inicialização do laboratório de um participante tem como objetivo definir a sequencia de tubos que será utilizada para armazenamento de material. A sequencia de tubos para coleta gerada utiliza como referencia os padrões previamente definidos no Sistema.
+A inicialização do laboratório só ocorre uma vez e é considerada um pré-requisito para que seja possível gerar etiquetas para identificação de tubos.
+<br />
+<br />
+[[images/lab-init.png|height="200"]]
+
 == Etiquetas de Laboratório ==
+Após a inicialização do laboratório é possível realizar o download das etiquetas correspondentes aos tubos atribuídos para o participante. 
+<br />
+<br />
+[[images/lab-init-labels.png|height="200"]]
+
+A impressão pode ser feita utilizando o botão imprimir disponível na nova aba iniciada pelo Sistema.
+
+<br />
+<br />
+[[images/lab-labels.png|height="200"]]
+
+
 === Configuração da Impressora ===
 Esse manual foi criado para auxiliar na instalação e configuração básica da impressora <b>Zebra TLP 2844</b>.
 
