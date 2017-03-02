@@ -5,7 +5,12 @@ Abaixo, o formato adotado para cada tipo de data:
 É o formato de data padrão do javascript. Será armazenado como ISOString e sofrerá alterações de valor conforme localidade (timezone) em que for remontado.
 
 Ex.:
+
 `new Date().toISOString()` output: _"2017-03-02T22:02:56.731Z"_
 
 ## Immutable Date  ##
 Padrão criado para armazenar datas que serão armazenadas e remontadas sem sofrer alterações de valor conforme a localidade (timezone).
+
+Ex.:
+
+`new ImmutableDate().toString()` output: _'2017-03-02 19:02:56.731'_
