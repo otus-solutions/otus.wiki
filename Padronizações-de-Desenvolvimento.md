@@ -15,3 +15,7 @@ Ex.:
 `new ImmutableDate().toString()`   **output**: _'2017-03-02 19:02:56.731'_
 
 Esse padrão extende o formato Date (Mutable date) e já implementa grande parte dos getters e setters de data e hora.
+
+### Manipulação no Back-end
+Em Java, utilizamos o formato LocalDateTime, que não altera os valores da hora nem da data. Esse padrão é aplicado em datas mutáveis e imutáveis.  
+A ideia é que somente o front-end aplique alterações de timezone (quando desejadas), ficando como responsabilidade do back-end manipulações independentes de localidade.
