@@ -4,7 +4,7 @@ Antes de realizar o primeiro uso do sistema é importante garantir que todos os 
 == Navegador ==
 A plataforma Otus é homologada para o navegador <b>Google Chrome versão superior a 52+</b>.<br/>
 <br/>
-Tenha certeza que está utilizando a o navegador e a versão correta pois <b><u>grande parte das funcionalidades não irá funcionar como deveria.</u></b><br/>
+Tenha certeza que está utilizando a o navegador e a versão correta pois <b><u>grande parte das funcionalidades não irão funcionar como deveria.</u></b><br/>
 <br/>
 A equipe de desenvolvimento esta trabalhando para ampliar o suporte para outros navegadores.
 Para descobrir a versão do seu navegador utilize o menu de opções:
