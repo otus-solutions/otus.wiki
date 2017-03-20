@@ -26,6 +26,8 @@ Após updates estruturais alguns dados não atualizados podem permanecer na base
 Antes de utilizar a Plataforma Otus garanta que a extensão Google Tradutor não esta instalada. Atualmente ela apresenta algumas incompatibilidades e pode ocasionar instabilidade no Sistema. Essa dificuldade está sendo tratada e em breve será resolvida.
 
 = Configuração Inicial =
+<b>Caso você não seja o administrador do Sistema, inicie no bloco  [https://github.com/ccem-dev/otus/wiki#Cadastramento_de_Usurio Cadastramento].</b>
+
 Após inicializar o Servidor que será responsável pela hospedagem do Sistema, serão necessárias algumas configurações para utilização dos serviços disponíveis. Ao realizar o primeiro acesso ao Sistema você será redirecionado para uma página de Configuração Inicial. As configurações existentes nessa tela são básicas e essenciais para utilização do Sistema.
 
 <blockquote>
