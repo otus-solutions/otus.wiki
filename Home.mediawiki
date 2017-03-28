@@ -11,6 +11,17 @@ Para descobrir a versão do seu navegador utilize o menu de opções:
 
 [[images/versao-google-chrome.gif|height="200"]]
 
+== Remover Cache ==
+O Sistema Otus utiliza em alguns momentos recursos do navegar para armazenamento em cache de páginas. Isso faz com que não seja necessário que o navegador vá até o servidor e busque arquivo já disponíveis, tornando o software mais rápido e eficiente. Para garantir que após novas atualizações todos as mudanças estejam disponíveis vamos demonstrar como limpar o cache de maneira manual e assim buscar do Servidor todas as atualizações disponíveis.
+
+1º : Com a página do Sistema Otus aberta, aperta a tecla F12
+2º : Uma nova janela (console) será visível. Selecione a aba Network
+3º : Selecione a opção <b>Disable cache</b>
+4º : Clique com o botão direito do mouse sobre o ícone "Reload" e selecione a opção "Empty Cache and Hard Reload", conforme indicado na imagem abaixo.
+5º : Aperte a tecla F12 para fechar o console
+
+[[images/hard-reload.png|height="200"]]
+
 == Limpeza base local ==
 Afim de melhorar a performance o sistema utiliza a base de dados disponível pelo navegador. Isso faz com que seja possível consultar informações sem a necessidade de consultar a rede múltiplas vezes.
 Após updates estruturais alguns dados não atualizados podem permanecer na base de dados do navegador. Isso ocorre principalmente com o uso de servidores de homologação, que podem sofrer esse tipo de atualização de forma mais constante. É importante realizar a limpeza da base local sempre que necessário.
