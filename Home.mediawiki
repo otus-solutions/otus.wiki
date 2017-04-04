@@ -14,11 +14,11 @@ Para descobrir a versão do seu navegador utilize o menu de opções:
 == Remover Cache ==
 O Sistema Otus utiliza em alguns momentos recursos do navegar para armazenamento em cache de páginas. Isso faz com que não seja necessário que o navegador vá até o servidor e busque arquivo já disponíveis, tornando o software mais rápido e eficiente. Para garantir que após novas atualizações todos as mudanças estejam disponíveis vamos demonstrar como limpar o cache de maneira manual e assim buscar do Servidor todas as atualizações disponíveis.
 
-1º : Com a página do Sistema Otus aberta, aperta a tecla F12
-2º : Uma nova janela (console) será visível. Selecione a aba Network
-3º : Selecione a opção <b>Disable cache</b>
-4º : Clique com o botão direito do mouse sobre o ícone "Reload" e selecione a opção "Empty Cache and Hard Reload", conforme indicado na imagem abaixo.
-5º : Aperte a tecla F12 para fechar o console
+# Com a página do Sistema Otus aberta, aperta a tecla F12
+# Uma nova janela (console) será visível. Selecione a aba Network
+# Selecione a opção <b>Disable cache</b>
+# Clique com o botão direito do mouse sobre o ícone "Reload" e selecione a opção "Empty Cache and Hard Reload", conforme indicado na imagem abaixo.
+# Aperte a tecla F12 para fechar o console
 
 [[images/hard-reload.png|height="200"]]
 
@@ -428,3 +428,8 @@ Itens do tipo texto são utilizadas para apresentar um texto não passível de r
 Itens do tipo imagem são utilizadas para apresentar instruções visuais não passiveis de resposta.
 
 [[images/item-imagem.png|height="200"]]
+
+== Metadados ==
+Durante o preenchimento de uma questão é possível responde-la utilizando metadados ou invés da resposta no formato da respectiva questão. Valores de metadado são previamente estabelecidos e mutualmente exclusivos em relação a resposta padrão, portanto <b>não é possível responder uma questão utilizando uma opção de metadado e uma resposta padrão</b>.
+
+[[images/metadata.png|height="200"]]
