@@ -1,5 +1,5 @@
 = Requisitos Técnicos =
-Antes de realizar o primeiro uso do sistema é importante garantir que todos os requisitos básicos foram garantidos.
+Antes de realizar o primeiro uso do sistema é importante garantir que todos os requisitos básicos foram garantidos. Existem  [https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DDesktop&hl=pt-BR requisitos mínimos] para utilização do navegador Google Chrome porem para uma utilização mais fluida indicamos que após a inicialização de todas as aplicações necessárias exista disponível, pelo menos, o valor de 200Mb de memória ram exclusivos para utilização da aplicação.
 
 == Navegador ==
 A plataforma Otus é homologada para o navegador <b>Google Chrome versão superior a 52+</b>.<br/>
