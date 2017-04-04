@@ -428,3 +428,8 @@ Itens do tipo texto são utilizadas para apresentar um texto não passível de r
 Itens do tipo imagem são utilizadas para apresentar instruções visuais não passiveis de resposta.
 
 [[images/item-imagem.png|height="200"]]
+
+== Metadados ==
+Durante o preenchimento de uma questão é possível responde-la utilizando metadados ou invés da resposta no formato da respectiva questão. Valores de metadado são previamente estabelecidos e mutualmente exclusivos em relação a resposta padrão, portanto <b>não é possível responder uma questão utilizando uma opção de metadado e uma resposta padrão</b>.
+
+[[images/metadata.png|height="200"]]
