@@ -416,6 +416,12 @@ Questão do tipo telefone tem como intuito realizar a entrada de números telef�
 
 [[images/questao-telefone.png|height="200"]]
 
+=== Autocomplete ===
+Questões do tipo autocomplete tem como intuito possibilitar a resposta de uma questão com base em uma lista de textos pré-definidos. Durante a busca da opção o sistema ira realizar a apresentação com base na proximidade com os valores disponíveis, respostas que possuem maior proximidade serão apresentadas primeiro.
+Após a seleção de um valor como resposta será possível realizar a remoção da mesma utilizando o menu [https://github.com/ccem-dev/otus/wiki/Home/_edit#limpar limpar].
+
+[[images/questao-autocomplete.png|height="200"]]
+
 == Itens ==
 São considerados itens todos os elementos que podem ser adicionados a um formulário e não são passiveis de resposta.
 
