@@ -177,8 +177,7 @@ A impressão pode ser feita utilizando o botão imprimir disponível na nova aba
 
 === Salvar como PDF ===
 Caso seja necessário, é possível salvar como pdf ao invés de realizar a impressão diretamente pelo browser.
-<br />
-Utilize o botão imprimir para abrir o gerenciador de impressão do navegador.
+Utilize o botão imprimir para abrir o gerenciador de impressão do navegador, como indicado na instrução  [https://github.com/ccem-dev/otus/wiki#salvar-como-pdf acima].
 <br />
 <br />
 [[images/pagina-impressao-chrome.png|height="200"]]
