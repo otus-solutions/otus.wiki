@@ -172,8 +172,24 @@ A impressão pode ser feita utilizando o botão imprimir disponível na nova aba
 <br />
 <br />
 [[images/lab-labels.png|height="200"]]
+<br />
+<br />
 
-
+=== Salvar como PDF ===
+Caso seja necessário, é possível salvar como pdf ao invés de realizar a impressão diretamente pelo browser.
+<br />
+Utilize o botão imprimir para abrir o gerenciador de impressão do navegador.
+<br />
+<br />
+[[images/pagina-impressao-chrome.png|height="200"]]
+<br />
+<br />
+Utilize a opção <b>Alterar</b>, visível no canto superior esquerdo, para selecionar a o modo <b>Salvar como PDF</b>.
+<br />
+<br />
+[[images/save-pdf-chrome.png|height="200"]]
+<br />
+<br />
 === Configuração da Impressora ===
 Esse manual foi criado para auxiliar na instalação e configuração básica da impressora <b>Zebra TLP 2844</b>.
 
