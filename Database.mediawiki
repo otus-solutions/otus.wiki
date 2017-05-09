@@ -2,6 +2,11 @@
 É de extrema importância manter rotinas para garantir um backup integro e disponível.
 Instruções para realizar backup e restore de dados:
 
+<b>Padrão Codificação</b>
+```shell
+export LC_ALL="en_US.UTF-8"
+```
+
 <b>Backup</b>
 ```shell
 mongodump --db otus --out /opt/backups/mongo/`date +"%m-%d-%y"` --username user --password password --authenticationDatabase database-autentication
