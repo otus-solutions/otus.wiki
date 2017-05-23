@@ -445,12 +445,12 @@ Questões do tipo upload tem como intuito possibilitar responder a respectiva ut
 
 [[images/questao-upload.png|height="200"]]
 
-<b>Seleção de Arquivos</b><br/>
+====Seleção de Arquivos====
 Para realizar o upload de um ou mais arquivos deve-se inicialmente selecionar os arquivos desejados através do botão <b>ADICIONAR ARQUIVOS</b>.
 
 [[images/adicionar-arquivos.png|height="200"]]
 
-<b>Enviar arquivos</b><br/>
+==== Enviar arquivos ====
 Após realizar a seleção de arquivos é necessário envia-los para a servidor, criando dessa maneira um vinculo entre ele e a respectiva questão. A ação pode ser feita individualmente ou em grupo.
 
 Para realizar o <u>envio de todos</u> os arquivos deve ser utilizado o botão <b>ENVIAR TODOS</b><br/>
@@ -459,10 +459,15 @@ Para realizar o <u>envio de todos</u> os arquivos deve ser utilizado o botão <b
 Para realizar o <u>envio individual</u> dos arquivos deve ser utilizado o botão <b>ENVIAR</b> ao lado do respectivo<br/>
 [[images/enviar-individual.png|height="200"]]
 
-<br />
-<br />
-
 O limite de tamanho do arquivo é definido através da configuração aplicada ao servidor. Indicamos 100mb, evitando uso excessivo da rede e possibilitando arquivos maiores.
+
+==== Remover Arquivo ====
+Arquivos selecionado ou que foram enviados para o servidor podem ser removidos utilizando a função <b>REMOVER</b> individualmente. <br/>
+Essa operação é irreversível caso seja aplicada em arquivos já enviados ao servidor.
+
+Para realizar a remoção de todos os arquivos selecionados pode ser utilizado o menu [https://github.com/ccem-dev/otus/wiki#limpar Limpar Questão].
+
+[[images/remove-upload.png|height="200"]]
 
 == Itens ==
 São considerados itens todos os elementos que podem ser adicionados a um formulário e não são passiveis de resposta.
