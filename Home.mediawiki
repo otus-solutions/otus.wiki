@@ -437,6 +437,33 @@ Após a seleção de um valor como resposta será possível realizar a remoção
 
 [[images/questao-autocomplete.png|height="200"]]
 
+=== Upload de Arquivos ===
+Questões do tipo upload tem como intuito possibilitar responder a respectiva utilizando um ou mais arquivos.
+É possível enviar múltiplos arquivos em formatos distintos, e após o seu envio, caso necessário, os arquivos enviados podem ser removidos ou baixados. 
+
+<b>Após o upload de um ou mais arquivos é necessário salvar ou finalizar a atividade pois caso isso não seja feito não será realizado o vinculo do arquivo enviado com a resposta.</b>
+
+[[images/questao-upload.png|height="200"]]
+
+<b>Seleção de Arquivos</b><br/>
+Para realizar o upload de um ou mais arquivos deve-se inicialmente selecionar os arquivos desejados através do botão <b>ADICIONAR ARQUIVOS</b>.
+
+[[images/adicionar-arquivos.png|height="200"]]
+
+<b>Enviar arquivos</b><br/>
+Após realizar a seleção de arquivos é necessário envia-los para a servidor, criando dessa maneira um vinculo entre ele e a respectiva questão. A ação pode ser feita individualmente ou em grupo.
+
+Para realizar o <u>envio de todos</u> os arquivos deve ser utilizado o botão <b>ENVIAR TODOS</b><br/>
+[[images/enviar-todos.png|height="200"]]
+
+Para realizar o <u>envio individual</u> dos arquivos deve ser utilizado o botão <b>ENVIAR</b> ao lado do respectivo<br/>
+[[images/enviar-individual.png|height="200"]]
+
+<br />
+<br />
+
+O limite de tamanho do arquivo é definido através da configuração aplicada ao servidor. Indicamos 100mb, evitando uso excessivo da rede e possibilitando arquivos maiores.
+
 == Itens ==
 São considerados itens todos os elementos que podem ser adicionados a um formulário e não são passiveis de resposta.
 
