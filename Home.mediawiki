@@ -486,3 +486,10 @@ Itens do tipo imagem são utilizadas para apresentar instruções visuais não p
 Durante o preenchimento de uma questão é possível responde-la utilizando metadados ou invés da resposta no formato da respectiva questão. Valores de metadado são previamente estabelecidos e mutualmente exclusivos em relação a resposta padrão, portanto <b>não é possível responder uma questão utilizando uma opção de metadado e uma resposta padrão</b>.
 
 [[images/metadata.png]]
+
+== Aceitar Respostas ==
+Durante a construção de um template é possível habilitar o recurso de <b>Aceitar Resposta</b>. Essa funcionalidade permite que após responder uma questão com um valor fora dos limites pré-estabelecidos seja possível ignorar a respectiva validação e aplicar a resposta. Essa funcionalidade não é habilitada por padrão, sendo de responsabilidade do construtor do template habilita-la.
+O disponibilidade da função é identificada através de um ícone dedicado (sobre o ícone da lixeira), conforme imagem abaixo:
+
+[[images/aceitar-resposta.png]]
+
