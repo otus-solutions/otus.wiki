@@ -213,6 +213,7 @@ Esse manual foi criado para auxiliar na instalação e configuração básica da
 [[images/printer-setup6.png|height="200"]]
 
 == Coleta de Tubos ==
+<pre style="color:red;">Funcionalidade em processo de Homologação</pre><br />
 Ao navegar para a tela de laboratório é possível realizar a ação de <b>coletar tubos</b>. Essa operação
 fornece ao usuário uma visão geral de todos os tubos gerados para o respectivo participante, aonde
 cada um pode assumir os seguintes status:<br />
