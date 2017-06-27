@@ -160,6 +160,9 @@ A inicialização do laboratório só ocorre uma vez e é considerada um pré-re
 <br />
 <br />
 [[images/lab-init.png|height="200"]]
+<br />
+<br />
+[[images/laboratorio.png|height="200"]]
 
 == Etiquetas de Laboratório ==
 Após a inicialização do laboratório é possível realizar o download das etiquetas correspondentes aos tubos atribuídos para o participante. 
