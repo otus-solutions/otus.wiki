@@ -189,6 +189,7 @@ Utilize a opção <b>Alterar</b>, visível no canto superior esquerdo, para sele
 [[images/save-pdf-chrome.png|height="200"]]
 <br />
 <br />
+
 === Configuração da Impressora ===
 Esse manual foi criado para auxiliar na instalação e configuração básica da impressora <b>Zebra TLP 2844</b>.
 
@@ -211,8 +212,44 @@ Esse manual foi criado para auxiliar na instalação e configuração básica da
 * Preencha os campos conforme a figura abaixo e clique em <b>Finish</b>
 [[images/printer-setup6.png|height="200"]]
 
+== Coleta de Tubos ==
+Ao navegar para a tela de laboratório é possível realizar a ação de <b>coletar tubos</b>. Essa operação
+fornece ao usuário uma visão geral de todos os tubos gerados para o respectivo participante, aonde
+cada um pode assumir os seguintes status:<br />
 
+<b>Não Processado:</b><br />
+Esse status indica que não houve nenhuma ação sobre o respectivo tubo, possivelmente
+indicando que a respectiva etapa laboratorial ainda não foi executada. Este é o primeiro status.<br />
 
+<b>Não Coletado:</b><br />
+Esse status indica que houve um processamento porém foi identificado que não existe uma coleta para o respectivo tubo. <br />
+
+<b>Coletado:</b><br />
+Esse status indica que o tubo foi processo e possui um registro de coleta valido.É possível aplicar a meta informação de Volume Parcial aos tubos que possuem o status de Coletado.<br />
+
+[[images/coleta-tubos.png|height="200"]]
+
+=== Registrar ===
+O registro de coleta de um tubo é feito através da inserção do código do respectivo no campo identificado abaixo: <br />
+
+[[images/toolbar-coleta-tubos.png|height="200"]]
+
+Após inserir o valor no campo, caso o tubo seja identificado como valido será destacado no conjunto apresentado.
+
+[[images/tubo-destaque.png|height="200"]]
+
+Após finalizar os eventos de coleta deve ser utilizado o botão <b>Salvar</b> para gravar todas as alterações.
+Os botões de <b>cancelar</b> e <b>voltar</b> irão desfazer as operações realizadas, porem somente após a confirmação da operação.
+
+=== Não Coletado ===
+Tubos que não foram coletados podem ser identificados através do checkbox <b>Não coletado</b> durante o processo de coleta.<br />
+
+[[images/tubo.png|height="200"]]
+
+=== Volume Parcial ===
+Após realizar a coleta de um tubo é possível identificar que o mesmo não possui o volume completa. Essa opção fica disponível após a seleção do mesmo como coletado.
+
+[[images/volume-parcial.png|height="200"]]
 
 = Menu de Navegação = 
 O Menu de Navegação tem como finalidade disponibilizar o acesso rápido a múltiplas áreas do Sistema e juntamente com isso, apresentar informações básicas para auxiliar o uso.
