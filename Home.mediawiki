@@ -400,6 +400,13 @@ Questões do tipo texto possibilitam que o usuário insira um texto livre. O tam
 
 [[images/questao-texto.png|height="200"]]
 
+=== Grade de Texto ===
+Questões do tipo grade de texto possibilitam a criação de uma questão de texto com múltiplos campos de entrada, organizados através de linhas e colunas, cada um dos campos com um único ID de extração.
+
+[[images/questao-grade-texto.png|height="200"]]
+
+Questões do tipo <b>grade de texto</b> que possuem a validação de obrigatório consideram que pelo menos um campo, dentre os apresentados, foi preenchido.
+
 === E-mail ===
 Questões do tipo e-mail garantem que o usuário somente poderá inserir um valor em um formato de e-mail valido.
 
