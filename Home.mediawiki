@@ -418,6 +418,12 @@ Questões de hora tem como finalidade registrar um determinado horário do dia. 
 
 [[images/questao-hora.png|height="200"]]
 
+==== Hora Atual ====
+<pre style="color:red;">Funcionalidade em processo de Homologação</pre><br />
+Caso o usuário queira responder uma questão de hora com o horário atual é possível através do botão ao lado esquerdo da questão, conforme abaixo:
+
+[[images/hora-atual.png|height="200"]]
+
 === Data ===
 Questões de data possibilitam que o entrevistador informe uma data em um formato especifico, utilizando a inserção manual ou selecionando o valor em um calendário.O valor informado pelo entrevistador <b>não</b> ira sofrer alterações com base em time zones distintas.<br />
 
