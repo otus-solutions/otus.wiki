@@ -148,6 +148,8 @@ No exemplo acima o valor informado é <b>Mari</b> e os resultados encontrados po
 Para realizar a seleção do participante basta clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção do mesmo você será direcionado para a página de atividades.
 
 = Laboratório =
+<pre>A visualização dos tubos disponíveis para o participante encontra-se em processo de homologação</pre>
+
 O Sistema Otus possui suporte para laboratório. Os seguintes recursos estão disponíveis: Coleta de material e identificação de tubos, Aliquotagem, transporte de amostras e upload de resultados.
 O acesso ao laboratório é possível através do menu lateral esquerdo:
 <br />
