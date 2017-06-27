@@ -280,7 +280,8 @@ Esse modelo de atividade é identificada pela imagem [[images/atividade-online-i
 Selecione qual atividade deseja adicionar. Múltiplas atividades podem ser adicionadas.
 
 == Lista de Atividades ==
-Após a seleção de um participante suas atividades serão listadas.
+<pre>A apresentação dos resultados em ordem alfabética encontra-se em homologação</pre>
+Após a seleção de um participante suas atividades serão listadas. A apresentação do resultado é feita em ordem alfabética.
 
 [[images/listagem-atividades.png|height="200"]]
 
