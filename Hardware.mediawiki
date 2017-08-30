@@ -1,0 +1,11 @@
+= Leitor Código de Barras = 
+== Enter após leitura ==
+Quando é realizada a leitura de um código de barras, por padrão é necessário realizar, caso necessário, a confirmação dos dados através da tecla enter. Para realizar essa ação utilizando o proprio leitor é necessário habilitar esse função no aparelho.
+
+=== Modelo Symbol 2208 ===
+Realize a leitura dos códigos sequencialmente.
+
+[[images/scan-options.png|height="200"]]
+[[images/data-suffix.png|height="200"]]
+[[images/enter.png|height="200"]]
+
