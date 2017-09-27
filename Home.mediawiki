@@ -223,14 +223,18 @@ cada um pode assumir os seguintes status:<br />
 
 <b>Não Processado:</b><br />
 Esse status indica que não houve nenhuma ação sobre o respectivo tubo, possivelmente
-indicando que a respectiva etapa laboratorial ainda não foi executada. Este é o primeiro status.
+indicando que a respectiva etapa laboratorial ainda não foi executada. Este é o primeiro status.<br />
 [[images/unprocessed-tube.png|height="200"]]
 
 <b>Não Coletado:</b><br />
-Esse status indica que houve um processamento porém foi identificado que não existe uma coleta para o respectivo tubo.[[images/tube-not-collected.png|height="200"]]
+Esse status indica que houve um processamento porém foi identificado que não existe uma coleta para o respectivo tubo.<br /> 
+[[images/tube-not-collected.png|height="200"]]
 
 <b>Coletado:</b><br />
-Esse status indica que o tubo foi processo e possui um registro de coleta valido.É possível aplicar a meta informação de Volume Parcial aos tubos que possuem o status de Coletado. [[images/collected-tube.png|height="200"]]
+Esse status indica que o tubo foi processo e possui um registro de coleta valido.É possível aplicar a meta informação de Volume Parcial aos tubos que possuem o status de Coletado. <br />
+[[images/collected-tube.png|height="200"]]
+
+<br />
 
 [[images/coleta-tubos.png|height="200"]]
 
