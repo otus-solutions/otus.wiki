@@ -352,8 +352,8 @@ A adição de atividades é realizada utilizando o botão flutuante disponível 
 [[images/adicao-atividades-icon.png|height="200"]]
 
 === Atividade em Papel ===
-Atividades em papel são atividades que que foram preenchidas primeiramente em papel sem utilização do Sistema portanto, foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>.
-Esse modelo de atividade é identificada pela imagem [[images/atividade-papel-icon.png|height="200"]].
+Atividades em papel são atividades que que foram preenchidas primeiramente em papel sem utilização do Sistema portanto, foram finalizadas deste modo. Para realizar o preenchimento desse tipo de atividade deve ser utilizada a opção <b>Atividade em Papel</b>. <br />
+[[images/atividade-papel-icon.png|height="200"]].
 
 Ao realizar a adição de uma atividade do tipo <b>Atividade em Papel</b> a mesma receberá como data de realização o valor informado pelo entrevistador durante a criação da mesmo (data em que o formulário em papel foi preenchido).
 
