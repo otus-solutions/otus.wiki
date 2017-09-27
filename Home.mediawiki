@@ -281,6 +281,18 @@ Para garantir a integridade dos códigos o sistema assume a seguinte mascara: <b
 
 Após a inserção da informação, através do leitor de códigos ou manualmente o sistema ira garantir a validação da mascara e o tamanho do código, que pode ser customizado para cada centro, podendo tambem ser utilizados multiplos tamanhos para cada centro. <br />
 
+<b>Validação Onda</b><br />
+[[images/aliquotagem-validacao-onda.png|height="200"]]
+
+<b>Validação Centro</b><br />
+[[images/aliquotagem-validacao-centro.png|height="200"]]
+
+<b>Validação Tipo</b><br />
+[[images/aliquotagem-validacao-tipo.png|height="200"]]
+
+<b>Validação Tamanho</b><br />
+[[images/aliquotagem-validacao-tamanho.png|height="200"]]
+
 Somente serão aceitos tubos que <b>já tenham sido coletados</b> e aliquotas <b>que não tenham sido registradas</b> anteriormente.
 
 == Exames ==
@@ -297,6 +309,8 @@ Ao selecionar um tubo para realizar a sua aliquotagem, o sistema ira automaticam
 Afim de possibilitar a construção de um biorrepositório, é possivel registrar o material extraido, para armazenamento a partir de um tubo coletado.
 
 As regras aplicadas ao armazenamento são as mesmas de exames. Os tipos definidos para armazenamento são passiveis de configuração com base no centro e/ou controle de qualidade.
+
+[[images/aliquotagem-armazenamento.png|height="200"]]
 
 = Menu de Navegação = 
 O Menu de Navegação tem como finalidade disponibilizar o acesso rápido a múltiplas áreas do Sistema e juntamente com isso, apresentar informações básicas para auxiliar o uso.
