@@ -12,6 +12,7 @@ Para descobrir a versão do seu navegador utilize o menu de opções:
 [[images/versao-google-chrome.gif|height="200"]]
 
 == Remover Cache ==
+<pre style="color:red;">Essa funcionalidade é necessária para versões anteriores 1.5.5</pre><br />
 O Sistema Otus utiliza em alguns momentos recursos do navegar para armazenamento em cache de páginas. Isso faz com que não seja necessário que o navegador vá até o servidor e busque arquivo já disponíveis, tornando o software mais rápido e eficiente. Para garantir que após novas atualizações todos as mudanças estejam disponíveis vamos demonstrar como limpar o cache de maneira manual e assim buscar do Servidor todas as atualizações disponíveis.
 
 # Com a página do Sistema Otus aberta, aperta a tecla F12
@@ -148,8 +149,6 @@ No exemplo acima o valor informado é <b>Mari</b> e os resultados encontrados po
 Para realizar a seleção do participante basta clicar sobre alguma das opções apresentadas na listagem da busca. Após a seleção do mesmo você será direcionado para a página de atividades.
 
 = Laboratório =
-<pre>A visualização dos tubos disponíveis para o participante encontra-se em processo de homologação</pre>
-
 O Sistema Otus possui suporte para laboratório. Os seguintes recursos estão disponíveis: Coleta de material e identificação de tubos, Aliquotagem, transporte de amostras e upload de resultados.
 O acesso ao laboratório é possível através do menu lateral esquerdo:
 <br />
@@ -218,20 +217,20 @@ Esse manual foi criado para auxiliar na instalação e configuração básica da
 [[images/printer-setup6.png|height="200"]]
 
 == Coleta de Tubos ==
-<pre style="color:red;">Funcionalidade em processo de Homologação</pre><br />
 Ao navegar para a tela de laboratório é possível realizar a ação de <b>coletar tubos</b>. Essa operação
 fornece ao usuário uma visão geral de todos os tubos gerados para o respectivo participante, aonde
 cada um pode assumir os seguintes status:<br />
 
 <b>Não Processado:</b><br />
 Esse status indica que não houve nenhuma ação sobre o respectivo tubo, possivelmente
-indicando que a respectiva etapa laboratorial ainda não foi executada. Este é o primeiro status.<br />
+indicando que a respectiva etapa laboratorial ainda não foi executada. Este é o primeiro status.
+[[images/unprocessed-tube.png|height="200"]]
 
 <b>Não Coletado:</b><br />
-Esse status indica que houve um processamento porém foi identificado que não existe uma coleta para o respectivo tubo. <br />
+Esse status indica que houve um processamento porém foi identificado que não existe uma coleta para o respectivo tubo.[[images/tube-not-collected.png|height="200"]]
 
 <b>Coletado:</b><br />
-Esse status indica que o tubo foi processo e possui um registro de coleta valido.É possível aplicar a meta informação de Volume Parcial aos tubos que possuem o status de Coletado.<br />
+Esse status indica que o tubo foi processo e possui um registro de coleta valido.É possível aplicar a meta informação de Volume Parcial aos tubos que possuem o status de Coletado. [[images/collected-tube.png|height="200"]]
 
 [[images/coleta-tubos.png|height="200"]]
 
@@ -323,7 +322,6 @@ Esse modelo de atividade é identificada pela imagem [[images/atividade-online-i
 Selecione qual atividade deseja adicionar. Múltiplas atividades podem ser adicionadas.
 
 == Lista de Atividades ==
-<pre>A apresentação dos resultados em ordem alfabética encontra-se em homologação</pre>
 Após a seleção de um participante suas atividades serão listadas. A apresentação do resultado é feita em ordem alfabética.
 
 [[images/listagem-atividades.png|height="200"]]
@@ -445,7 +443,6 @@ Questões do tipo texto possibilitam que o usuário insira um texto livre. O tam
 [[images/questao-texto.png|height="200"]]
 
 === Grade de Texto ===
-<pre style="color:red;">Funcionalidade em processo de Homologação</pre><br />
 Questões do tipo grade de texto possibilitam a criação de uma questão de texto com múltiplos campos de entrada, organizados através de linhas e colunas, cada um dos campos com um único ID de extração.
 
 [[images/questao-grade-texto.png|height="200"]]
@@ -463,7 +460,6 @@ Questões de hora tem como finalidade registrar um determinado horário do dia. 
 [[images/questao-hora.png|height="200"]]
 
 ==== Hora Atual ====
-<pre style="color:red;">Funcionalidade em processo de Homologação</pre><br />
 Caso o usuário queira responder uma questão de hora com o horário atual é possível através do botão ao lado esquerdo da questão, conforme abaixo:
 
 [[images/hora-atual.png|height="200"]]
