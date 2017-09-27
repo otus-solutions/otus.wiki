@@ -293,6 +293,9 @@ Após a inserção da informação, através do leitor de códigos ou manualment
 <b>Validação Tamanho</b><br />
 [[images/aliquotagem-validacao-tamanho.png|height="200"]]
 
+<b>Validação Repetição</b><br />
+[[images/aliquotagem-validacao-repeticao.png|height="200"]]
+
 Somente serão aceitos tubos que <b>já tenham sido coletados</b> e aliquotas <b>que não tenham sido registradas</b> anteriormente.
 
 == Exames ==
