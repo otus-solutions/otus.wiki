@@ -260,6 +260,44 @@ Após realizar a coleta de um tubo é possível identificar que o mesmo não pos
 
 [[images/volume-parcial.png|height="200"]]
 
+= Aliquotagem =
+Após a realização do registro de coleta de material é possível realizar o registro da aliquotagem do respectivo material. Esse procedimento tem como objetivo registrar a divisão do material para exames e/ou armazenamento, facilitando a busca e o relacionamento desses dados com outras informações existentes no sistema. <br />
+
+[[images/tela-aliquotagem.png|height="200"]]
+
+A respectiva área esta disponível através do botão <b>Aliquotagem</b>, existente no menu superior do laboratório do participante.<br />
+
+[[images/aliquotagem-button.png|height="200"]]
+
+== Códigos de Aliquotas ==
+Diferente dos códigos de tubos, o sistema não possui previamente registrados os códigos de aliquotas, por se tratarem de códigos gerados sobre demanda, que necessitam de uma impressão especial devido a resistentes ao frio.
+Para garantir a integridade dos códigos o sistema assume a seguinte mascara: <br />
+
+<b>OCT000000</b> <br />
+<b>O</b>: Código referente a Onda <br />
+<b>C</b>: Código atribuido ao centro <br />
+<b>T</b>: Tipo de container, tubo, palheta ou criotubo <br />
+<b>000000</b>: Sequencial de digitos. <br />
+
+Após a inserção da informação, através do leitor de códigos ou manualmente o sistema ira garantir a validação da mascara e o tamanho do código, que pode ser customizado para cada centro, podendo tambem ser utilizados multiplos tamanhos para cada centro. <br />
+
+Somente serão aceitos tubos que <b>já tenham sido coletados</b> e aliquotas <b>que não tenham sido registradas</b> anteriormente.
+
+== Exames ==
+O armazenamento de exames tem como objectivo registrar todas as aliquotas que serão utilizadas para gerar exames de um determinado participante. Cada aliquota é registrada juntamente com o tubo que deu origim ao material, afim de manter o rastreio da informação. <br />
+O Sistema permite configurar quais serão os tipos e a quantidade de exames disponiveis para cada participante, levando em consideração o seu <b>Centro</b> e/ou Controle de Qualidade. <br />
+
+[[images/aliquotagem-exames.png|height="200"]]
+
+Ao selecionar um tubo para realizar a sua aliquotagem, o sistema ira automaticamente direcionar o foco para o campo da aliquota, caso o usuário insira o códito do tubo, o mesmo será direcionado para o campo esquerdo, evitando a necessidade de mover o cursor para o local.
+
+[[images/aliquotagem-campo-tubo.png|height="200"]]
+
+== Armazenamento ==
+Afim de possibilitar a construção de um biorrepositório, é possivel registrar o material extraido, para armazenamento a partir de um tubo coletado.
+
+As regras aplicadas ao armazenamento são as mesmas de exames. Os tipos definidos para armazenamento são passiveis de configuração com base no centro e/ou controle de qualidade.
+
 = Menu de Navegação = 
 O Menu de Navegação tem como finalidade disponibilizar o acesso rápido a múltiplas áreas do Sistema e juntamente com isso, apresentar informações básicas para auxiliar o uso.
 
